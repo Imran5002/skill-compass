@@ -93,7 +93,9 @@ function drawTrend(reset) {
   const base = r => r[6] ?? r[5];
   if (reset) {
     const move = rows.filter(r => T[r[1]] && base(r) != null && D.category[r[1]] !== "practice" && Math.max(r[4], base(r)) >= 3).sort((a, b) => (b[4] - base(b)) - (a[4] - base(a)));
-    state.lines = [...new Set([...move.slice(0, 2), ...move.slice(-2)].map(r => r[1]))];
+            // A short history has nothing to compare with. Then show the four most wanted skills
+    const start = move.length ? [...move.slice(0, 2), ...move.slice(-2)] : rows.filter(r => T[r[1]] && D.category[r[1]] !== "practice").slice(0, 4);
+    state.lines = [...new Set(start.map(r => r[1]))];
   }
   $("trendnote").textContent = `Share of ${role === "All tech" ? "tech" : role} jobs that name each skill` + (long ? ", as an average of four quarters." : ", by quarter.");
   const names = Object.keys(T).map(Number).sort((a, b) => S[a].localeCompare(S[b]));

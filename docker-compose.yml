@@ -1,0 +1,45 @@
+# docker compose up -d --build
+#   dashboard  http://localhost:8080
+#   Dagster    http://localhost:3000   (starts when the first run is finished)
+name: skill-compass
+
+x-compass: &compass
+  image: skill-compass
+  build:
+    context: .
+    dockerfile: docker/Dockerfile
+  environment:
+    # The three newest quarters are a 600 MB download. "all" reads everything since 2019, which is 7 GB
+    COMPASS_PERIODS: ${COMPASS_PERIODS:-2026-Q1,2026-Q2,2026-Q3}
+    COMPASS_WORKERS: ${COMPASS_WORKERS:-2}
+    COMPASS_LIVE: ${COMPASS_LIVE:-0}      # 1 = also fetch the jobs open now, 10 to 15 minutes more
+    COMPASS_OFFLINE: ${COMPASS_OFFLINE:-}
+  volumes:
+    - data:/data
+    - site:/site
+
+services:
+  pipeline:
+    <<: *compass
+    command: compass run
+
+  dashboard:
+    image: nginx:stable-alpine
+    ports: ["127.0.0.1:8080:80"]
+    volumes:
+      - site:/usr/share/nginx/html:ro,nocopy
+    depends_on:
+      pipeline: {condition: service_started}
+    restart: unless-stopped
+
+  dagster:
+    <<: *compass
+    command: sh -c "mkdir -p $$DAGSTER_HOME && cp docker/dagster.yaml $$DAGSTER_HOME/ && exec dagster dev -h 0.0.0.0 -p 3000 -m compass.orchestration"
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      pipeline: {condition: service_completed_successfully}
+    restart: unless-stopped
+
+volumes:
+  data:
+  site:

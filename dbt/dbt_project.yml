@@ -1,0 +1,17 @@
+name: compass
+version: "1.0"
+profile: compass
+model-paths: [models]
+test-paths: [tests]
+macro-paths: [macros]
+clean-targets: [target, logs]
+flags:
+  send_anonymous_usage_stats: false
+models:
+  compass:
+    staging: {+materialized: table}
+    marts: {+materialized: table}
+vars:
+  repost_days: 60          # the same text from the same employer again within this many days is one job
+  first_month: "2019-01-01"
+  min_group: 30            # smaller groups are not reported

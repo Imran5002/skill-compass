@@ -1,0 +1,2897 @@
+code,occupation,field
+5,Planeringsarkitekt/Fysisk planerare,Tekniskt arbete
+25,Inredningsdesigner,"Kultur, media, design"
+57,"Projekteringsingenjör, elkraft",Yrken med teknisk inriktning
+59,"Utvecklingsingenjör, elkraft",Yrken med teknisk inriktning
+69,"Processingenjör, elkraft",Yrken med teknisk inriktning
+76,"Standardiseringsingenjör, elkraft",Yrken med teknisk inriktning
+77,"Beräkningsingenjör, el-tele",Yrken med teknisk inriktning
+80,Mjukvaruutvecklare,Data/IT
+83,"Utvecklingsingenjör, el-tele",Yrken med teknisk inriktning
+84,Applikationsingenjör,Yrken med teknisk inriktning
+88,"Experimentingenjör, el-tele",Tekniskt arbete
+91,"Planeringsingenjör, el-tele",Yrken med teknisk inriktning
+92,"Processingenjör, el-tele",Yrken med teknisk inriktning
+96,"Besiktningsingenjör, el-tele",Yrken med teknisk inriktning
+101,"Provningsingenjör, el-tele",Yrken med teknisk inriktning
+105,Signalingenjör,Tekniskt arbete
+112,"Utvecklingsingenjör, maskin",Yrken med teknisk inriktning
+115,"Driftingenjör, maskin",Yrken med teknisk inriktning
+120,"Processingenjör, maskin",Yrken med teknisk inriktning
+127,"Provningsingenjör, maskin",Yrken med teknisk inriktning
+132,Fartygskonstruktör,Yrken med teknisk inriktning
+133,Flygingenjör,Yrken med teknisk inriktning
+139,Svetsingenjör,Yrken med teknisk inriktning
+161,Produktutvecklare,Yrken med teknisk inriktning
+162,Standardiseringsingenjör,Yrken med teknisk inriktning
+163,Textilingenjör,Yrken med teknisk inriktning
+164,Besiktningsingenjör,Säkerhet och bevakning
+167,Kontrollingenjör,Yrken med teknisk inriktning
+176,Logistikingenjör,Yrken med teknisk inriktning
+177,Materialplanerare,Yrken med teknisk inriktning
+178,Materialstyrare,Yrken med teknisk inriktning
+181,Exploateringsingenjör,"Administration, ekonomi, juridik"
+183,Markförhandlare,"Administration, ekonomi, juridik"
+185,"Forskningsingenjör, metallurgi",Yrken med teknisk inriktning
+187,Bergsingenjör,Yrken med teknisk inriktning
+192,"Processingenjör, gruv",Yrken med teknisk inriktning
+193,"Produktionsingenjör, gruv",Yrken med teknisk inriktning
+194,"Utvecklingsingenjör, gruv",Yrken med teknisk inriktning
+196,Ingenjörsgeolog,Tekniskt arbete
+203,"Processingenjör, metallurgi",Yrken med teknisk inriktning
+204,Valsverksingenjör,Yrken med teknisk inriktning
+208,Kostchef,"Hotell, restaurang, storhushåll"
+209,Köksföreståndare,"Hotell, restaurang, storhushåll"
+210,Storhushållsföreståndare,"Hotell, restaurang, storhushåll"
+211,Husmor,"Hotell, restaurang, storhushåll"
+212,Kursgårdsföreståndare,"Hotell, restaurang, storhushåll"
+213,Hotellhusfru,Sanering och renhållning
+217,Chefskock,"Hotell, restaurang, storhushåll"
+218,Dietkock/Dietkokerska,"Hotell, restaurang, storhushåll"
+221,Kökschef,Chefer och verksamhetsledare
+222,Köksmästare,"Hotell, restaurang, storhushåll"
+224,Souschef,"Hotell, restaurang, storhushåll"
+225,"Grillkock, snabbmat","Hotell, restaurang, storhushåll"
+230,"Kallskänka, fartyg","Hotell, restaurang, storhushåll"
+235,"Servitör/Servitris, fartyg","Hotell, restaurang, storhushåll"
+236,Sommelier,"Hotell, restaurang, storhushåll"
+237,"Ekonomibiträde, fartyg","Hotell, restaurang, storhushåll"
+240,Damfrisör,Kropps- och skönhetsvård
+241,Herrfrisör,Kropps- och skönhetsvård
+245,Perukmakare,Kropps- och skönhetsvård
+247,Färgkonsulent,Kropps- och skönhetsvård
+249,Manikyrist/Manikurist,Kropps- och skönhetsvård
+252,Stylist,Kropps- och skönhetsvård
+253,Fotterapeut/Fotvårdsspecialist,Kropps- och skönhetsvård
+254,Pedikyrist/Pedikurist,Kropps- och skönhetsvård
+257,Begravningsassistent,Yrken med social inriktning
+258,Begravningsbyråföreståndare,Yrken med social inriktning
+259,Kapellvaktmästare,"Installation, drift, underhåll"
+263,Krematorievaktmästare,Yrken med social inriktning
+264,Klubbvärdinna,Yrken med social inriktning
+265,Påklädare,Hantverk
+266,Köttmästare,Industriell tillverkning
+267,Styckmästare,Industriell tillverkning
+272,Tårtmakare,Hantverk
+273,Installationstekniker,"Installation, drift, underhåll"
+274,Kraftstationsmaskinist,"Installation, drift, underhåll"
+275,Kraftverksoperatör,"Installation, drift, underhåll"
+276,Maskinmästare,"Installation, drift, underhåll"
+277,Stationsmontör,"Installation, drift, underhåll"
+278,"Driftmaskinist, reningsverk","Installation, drift, underhåll"
+279,"Maskintekniker, vattenverk","Installation, drift, underhåll"
+280,"Drifttekniker, förbränningsstation","Installation, drift, underhåll"
+281,"Kylmaskinist, kyl- och frysanläggning","Installation, drift, underhåll"
+286,Flygplansmontör,Industriell tillverkning
+287,Motorbyggare,Industriell tillverkning
+288,Motormontör,Industriell tillverkning
+291,Eldare,"Installation, drift, underhåll"
+292,Ångmaskinist,"Installation, drift, underhåll"
+293,Ångpanneeldare,"Installation, drift, underhåll"
+294,Däckmontör/Däck- och hjulmekaniker,Industriell tillverkning
+297,"Montör, metallprodukter",Industriell tillverkning
+298,Persiennmontör,Industriell tillverkning
+299,Plastmontör,Industriell tillverkning
+300,Solskyddsmontör,Industriell tillverkning
+303,Möbelmontör/Inredningsmontör,Industriell tillverkning
+304,"Avsynare, el-tele",Industriell tillverkning
+305,"Avsynare, elkrafttekniska produkter",Industriell tillverkning
+306,"Avsynare, elteknik",Industriell tillverkning
+307,Elektronikmontör,Industriell tillverkning
+312,Kretskortsmontör,Industriell tillverkning
+314,Batteriarbetare/Ackumulatorarbetare,Industriell tillverkning
+318,Kabelmaskinoperatör,Industriell tillverkning
+319,"Forskningslaborant, kemi",Tekniskt arbete
+322,"Laborant, kemi",Yrken med teknisk inriktning
+323,"Laboratorietekniker, kemi",Yrken med teknisk inriktning
+324,"Forskningslaborant, fysik",Yrken med teknisk inriktning
+326,"Instrumentingenjör, fysik",Yrken med teknisk inriktning
+327,"Laborant, fysik",Yrken med teknisk inriktning
+328,"Laboratorietekniker, fysik",Tekniskt arbete
+329,"Materialprovare, fysik",Yrken med teknisk inriktning
+330,"Mättekniker, fysik",Yrken med teknisk inriktning
+331,"Fysiologassistent, laborant",Yrken med teknisk inriktning
+332,Geologassistent,Yrken med teknisk inriktning
+336,Mikroskopist,Yrken med teknisk inriktning
+338,Kartograf,Yrken med teknisk inriktning
+339,Kartritare,Tekniskt arbete
+340,Karttekniker,Yrken med teknisk inriktning
+341,Lantmäteriingenjör,Tekniskt arbete
+347,"Forskningsingenjör, elkraft",Yrken med teknisk inriktning
+350,"Forskningsingenjör, el-tele",Tekniskt arbete
+353,"Forskningsingenjör, maskin",Yrken med teknisk inriktning
+362,Skeppsmätare,Säkerhetsarbete
+363,Elektrotekniker,Yrken med teknisk inriktning
+373,"Produktionstekniker, petroleumutvinning",Yrken med teknisk inriktning
+377,Besiktningsassistent,Industriell tillverkning
+378,Avsmakare,Industriell tillverkning
+379,Mjölkbedömare,Industriell tillverkning
+384,"Distributionschef, energi",Chefer och verksamhetsledare
+385,"Driftchef, VA",Chefer och verksamhetsledare
+386,Badföreståndare,Chefer och verksamhetsledare
+387,Golfbaneföreståndare,Chefer och verksamhetsledare
+388,Idrottsplatschef,Chefer och verksamhetsledare
+389,Simhallsföreståndare,Chefer och verksamhetsledare
+390,Travbaneföreståndare,Chefer och verksamhetsledare
+394,Hotellchef,Chefer och verksamhetsledare
+395,Källarmästare,Chefer och verksamhetsledare
+396,Bilrekonditionerare,Sanering och renhållning
+397,Bilvårdare/Garagearbetare,Sanering och renhållning
+398,Leveransman,Sanering och renhållning
+399,Rostskyddsbehandlare,Industriell tillverkning
+401,Personalansvarig,"Administration, ekonomi, juridik"
+406,Marknadskommunikatör,"Försäljning, inköp, marknadsföring"
+407,Marknadskonsult,"Försäljning, inköp, marknadsföring"
+408,Marknadskoordinator,"Försäljning, inköp, marknadsföring"
+409,Mediakonsulent,"Administration, ekonomi, juridik"
+410,Mediaplanerare,"Administration, ekonomi, juridik"
+411,PR-konsult,"Administration, ekonomi, juridik"
+412,PR-man,"Administration, ekonomi, juridik"
+413,"Produktchef, marknadsföring","Försäljning, inköp, marknadsföring"
+414,Reklamkonsulent,"Försäljning, inköp, marknadsföring"
+415,Reklamman,"Försäljning, inköp, marknadsföring"
+416,Marknadsplanerare,"Försäljning, inköp, marknadsföring"
+417,Marknadsundersökare,"Försäljning, inköp, marknadsföring"
+419,Fastighetsekonom,"Administration, ekonomi, juridik"
+422,Förvaltningsekonom,"Administration, ekonomi, juridik"
+423,Hälsoekonom,"Administration, ekonomi, juridik"
+427,Miljöekonom,"Administration, ekonomi, juridik"
+428,Privatekonom,"Administration, ekonomi, juridik"
+431,Instruktionsförare,Transport
+438,Barnflicka/Barnvakt,Sanering och renhållning
+443,Hemhjälp,Sanering och renhållning
+444,"Arbetsledare, städ/Städledare",Sanering och renhållning
+446,Instruktionsstädare,Sanering och renhållning
+449,Byggstädare,Sanering och renhållning
+451,Fartygsstädare,Sanering och renhållning
+452,Fastighetsstädare,Sanering och renhållning
+455,Hotellstädare,Sanering och renhållning
+458,Industristädare,Sanering och renhållning
+459,Kontorsstädare,Sanering och renhållning
+462,Sjukhusstädare,Sanering och renhållning
+463,Cabin stewardess/Hyttvärdinna,Sanering och renhållning
+464,Städare/Lokalvårdare,Sanering och renhållning
+466,Trappstädare,Sanering och renhållning
+468,Vagnsstädare,Sanering och renhållning
+470,Bespisningsbiträde/Skolmåltidsbiträde,"Hotell, restaurang, storhushåll"
+472,"Ekonomibiträde, storhushåll","Hotell, restaurang, storhushåll"
+474,Frukostvärd/Frukostvärdinna,"Hotell, restaurang, storhushåll"
+483,Köksbiträde,"Hotell, restaurang, storhushåll"
+493,Laboratoriediskare,"Hotell, restaurang, storhushåll"
+500,"Skotarförare, skogsbruk",Naturbruk
+501,"Skördarförare, skogsbruk",Naturbruk
+505,Beläggningsmaskinförare,Bygg och anläggning
+507,Grävmaskinförare,Bygg och anläggning
+509,Lastmaskinförare,Bygg och anläggning
+511,Pålmaskinförare,Bygg och anläggning
+513,Väghyvelförare,Bygg och anläggning
+516,Avisningsmaskinförare,Bygg och anläggning
+521,Mudderverkskötare,Bygg och anläggning
+522,Pistmaskinförare,Bygg och anläggning
+524,Renhållningsmaskinförare,Bygg och anläggning
+530,Färdtjänstbussförare,"Transport, distribution, lager"
+531,Färdtjänstförare,"Transport, distribution, lager"
+534,Distributionsförare,"Transport, distribution, lager"
+541,Tank- och bulkbilsförare,"Transport, distribution, lager"
+550,Pilot/Trafikflygare/Flygkapten,"Transport, distribution, lager"
+553,Pilot/Trafikflygare/Flygstyrman,Transport
+554,Helikopterförare/Helikopterpilot,"Transport, distribution, lager"
+559,Flygledare,"Transport, distribution, lager"
+562,Brandinspektör,Säkerhet och bevakning
+564,Brandtekniker,Säkerhet och bevakning
+566,Skyddsingenjör,Säkerhet och bevakning
+568,Säkerhetsingenjör,Säkerhet och bevakning
+578,"Försäkringsutredare, försäkringskassa","Administration, ekonomi, juridik"
+582,"Personlig handläggare, försäkringskassa","Administration, ekonomi, juridik"
+587,"Kassaföreståndare, arbetslöshetskassa","Administration, ekonomi, juridik"
+589,"Omprövningshandläggare, arbetslöshetskassa","Administration, ekonomi, juridik"
+592,"Servicechef, bilverkstad","Försäljning, inköp, marknadsföring"
+598,Bussmekaniker,"Installation, drift, underhåll"
+600,Fordonstekniker/Bilmekaniker/Personbilsmekaniker,"Installation, drift, underhåll"
+608,Helikoptertekniker,Yrken med teknisk inriktning
+610,Arbetsmiljöingenjör,Säkerhet och bevakning
+619,Traktormekaniker,"Installation, drift, underhåll"
+621,Truckreparatör,"Installation, drift, underhåll"
+622,"Fordonsingenjör, Trafikverket",Säkerhetsarbete
+624,"Besiktningstekniker, bilprovning",Säkerhet och bevakning
+625,"Besiktningsingenjör, bilprovning",Säkerhet och bevakning
+631,Kemikalieinspektör,Naturvetenskap
+640,Helikoptermekaniker,"Installation, drift, underhåll"
+642,Byggnadskontrollant,Säkerhet och bevakning
+643,Tvättchef,Chefer och verksamhetsledare
+645,"Massablekare, processoperatör",Industriell tillverkning
+646,"Massakokare, processoperatör",Industriell tillverkning
+647,Massamaskinförare,Industriell tillverkning
+651,"Torkmaskinförare, massaindustri",Industriell tillverkning
+659,Pappersarbetare,Industriell tillverkning
+660,Pappersmaskinförare,Industriell tillverkning
+667,"Rullare, papper",Industriell tillverkning
+683,Affärsresesäljare,"Försäljning, inköp, marknadsföring"
+688,Charterresesäljare,"Försäljning, inköp, marknadsföring"
+691,Resebyråassistent,"Försäljning, inköp, marknadsföring"
+693,Resehandläggare,"Försäljning, inköp, marknadsföring"
+694,"Säljledare, resebyrå","Försäljning, inköp, marknadsföring"
+695,Färdledare/Turledare,"Försäljning, inköp, marknadsföring"
+696,"Platschef, reseföretag","Försäljning, inköp, marknadsföring"
+699,Fiskeguide,"Försäljning, inköp, marknadsföring"
+700,Företagsguide,"Försäljning, inköp, marknadsföring"
+702,Lokalguide,"Försäljning, inköp, marknadsföring"
+703,Rundtursguide,"Försäljning, inköp, marknadsföring"
+705,Vildmarksguide,"Försäljning, inköp, marknadsföring"
+708,Konferenschef,Chefer och verksamhetsledare
+710,Hotellvärd/Hotellvärdinna,"Hotell, restaurang, storhushåll"
+712,Konferensvärd/Konferensvärdinna,"Hotell, restaurang, storhushåll"
+716,Nattreceptionist/Nattportier,"Hotell, restaurang, storhushåll"
+719,Vandrarhemsföreståndare,"Hotell, restaurang, storhushåll"
+721,Kontorsreceptionist,"Administration, ekonomi, juridik"
+726,Stugvärd,"Hotell, restaurang, storhushåll"
+727,Turistassistent,"Försäljning, inköp, marknadsföring"
+728,Turistinformatör,"Försäljning, inköp, marknadsföring"
+729,Turistsekreterare,"Administration, ekonomi, juridik"
+730,Turistvärd/Turistvärdinna,"Försäljning, inköp, marknadsföring"
+733,"Depåförare, spårburen trafik","Transport, distribution, lager"
+744,"Barkmaskinskötare, sågverk",Industriell tillverkning
+750,"Hyveloperatör, sågverk",Industriell tillverkning
+760,Sågare,Industriell tillverkning
+762,Sågoperatör,Industriell tillverkning
+763,Sågverksarbetare,Industriell tillverkning
+768,Incheckare,"Försäljning, inköp, marknadsföring"
+782,Flygvärd/Flygvärdinna/Flygsteward,"Transport, distribution, lager"
+783,Kabinchef/Purser,"Transport, distribution, lager"
+786,Båtvärdinna,Transport
+795,Tågvärd/Tågvärdinna,"Transport, distribution, lager"
+796,Driftelektriker,"Installation, drift, underhåll"
+797,"Driftmontör, elkraft","Installation, drift, underhåll"
+798,Elektromekaniker,"Installation, drift, underhåll"
+799,Elreparatör,"Installation, drift, underhåll"
+801,Fabrikselektriker,"Installation, drift, underhåll"
+802,Maskinelektriker,"Installation, drift, underhåll"
+805,Verkstadselektriker,"Installation, drift, underhåll"
+806,Rulltrappmontör,"Installation, drift, underhåll"
+810,Hushållsmaskinreparatör/Vitvarureparatör,"Installation, drift, underhåll"
+812,Instrumentelektriker/Instrumenttekniker,"Installation, drift, underhåll"
+817,Signaltekniker,"Installation, drift, underhåll"
+827,Kommunikationselektriker,"Installation, drift, underhåll"
+828,"Ledningsmontör, tele","Installation, drift, underhåll"
+839,Teletekniker,"Installation, drift, underhåll"
+842,Elektronikreparatör,"Installation, drift, underhåll"
+845,Symaskinsreparatör,"Installation, drift, underhåll"
+847,TV-tekniker/Hemelektroniktekniker,"Installation, drift, underhåll"
+850,"Kabelmontör, elkraft",Industriell tillverkning
+853,"Linjemontör, elkraft","Installation, drift, underhåll"
+855,"Linjereparatör, elkraft","Installation, drift, underhåll"
+857,Elverksmontör,"Installation, drift, underhåll"
+858,"Stationsmontör, elkraft","Installation, drift, underhåll"
+859,Hydraulmontör,"Installation, drift, underhåll"
+860,Hydraulreparatör,"Installation, drift, underhåll"
+861,Maskinbyggare,"Installation, drift, underhåll"
+862,"Maskinmekaniker, industri/varvsindustri","Installation, drift, underhåll"
+863,Maskinmontör,"Installation, drift, underhåll"
+864,"Maskinreparatör, stationära","Installation, drift, underhåll"
+866,Pumpmontör,Industriell tillverkning
+867,Pumpreparatör,"Installation, drift, underhåll"
+868,Robotmontör,Industriell tillverkning
+869,Turbinmontör,"Installation, drift, underhåll"
+870,Turbinreparatör,"Installation, drift, underhåll"
+871,Underhållsmekaniker,"Installation, drift, underhåll"
+872,"Vagnreparatör, järnväg","Installation, drift, underhåll"
+874,Juvelfattare,Hantverk
+875,Silversmed,Hantverk
+880,Ädelstensslipare,Hantverk
+886,Taxitelefonist,"Administration, ekonomi, juridik"
+891,Utlandstelefonist,"Administration, ekonomi, juridik"
+925,"Blandarskötare, sprängämnesindustri",Industriell tillverkning
+929,"Maskinoperatör, sprängämnen och pyroteknik",Industriell tillverkning
+931,Sprängämnesarbetare,Industriell tillverkning
+956,Dragspelsreparatör,Hantverk
+962,Verkmakare,Hantverk
+965,Musikinstrumentmakare,Hantverk
+968,"Formmaskinskötare, plast",Industriell tillverkning
+970,"Härdare, plast",Industriell tillverkning
+971,"Kalanderskötare, plast",Industriell tillverkning
+972,Laminatpressare,Industriell tillverkning
+973,"Laminerare, plast",Industriell tillverkning
+974,Plastbåtbyggare,Industriell tillverkning
+975,Plastgjutare,Industriell tillverkning
+976,Plasthärdare,Industriell tillverkning
+978,Plastmaskinoperatör,Industriell tillverkning
+980,Plastreparatör,Industriell tillverkning
+983,Plastsvetsare,Industriell tillverkning
+984,Plastvaruarbetare,Industriell tillverkning
+986,Skumplastarbetare,Industriell tillverkning
+989,Uppläggare,Industriell tillverkning
+991,Hemtextilsömmerska,Industriell tillverkning
+993,Konfektionssömmerska,Industriell tillverkning
+997,Industrisömmerska,Industriell tillverkning
+998,"Maskinoperatör, konservering",Industriell tillverkning
+1000,"Maskinoperatör, kött",Industriell tillverkning
+1005,"Maskinoperatör, fisk",Industriell tillverkning
+1008,Färdigmatlagare,Industriell tillverkning
+1014,"Maskinoperatör, rökning",Industriell tillverkning
+1043,Väskmakare,Industriell tillverkning
+1047,Repslagare,Industriell tillverkning
+1052,Färgare,Industriell tillverkning
+1054,Plysare,Industriell tillverkning
+1057,Textiltryckare,Industriell tillverkning
+1063,"Maskinoperatör, bageri",Industriell tillverkning
+1069,"Maskinoperatör, gummiindustri",Industriell tillverkning
+1085,Regummerare,Industriell tillverkning
+1094,"Maskinoperatör, konfektyrindustri",Industriell tillverkning
+1099,Kemtvättare,Industriell tillverkning
+1102,Mattvättare,Industriell tillverkning
+1105,"Pressare, kläder",Sanering och renhållning
+1111,Tvätteriarbetare/Tvättbiträde,Industriell tillverkning
+1118,Kvarnoperatör,Industriell tillverkning
+1119,"Maskinoperatör, foder",Industriell tillverkning
+1120,Mjölnare,Industriell tillverkning
+1121,"Processoperatör, kvarn",Industriell tillverkning
+1122,Siloarbetare,Industriell tillverkning
+1123,Spannmålsarbetare,Industriell tillverkning
+1124,Spannmålstorkare,Industriell tillverkning
+1154,"Maskinoperatör, sockerindustri",Industriell tillverkning
+1164,"Maskinoperatör, te-, kaffe- och kakaoberedning",Industriell tillverkning
+1170,"Maskinoperatör, tobaksindustri",Industriell tillverkning
+1174,"Tappare, bryggeri",Industriell tillverkning
+1175,Tappmaskinskötare,Industriell tillverkning
+1176,Brygghusarbetare,Industriell tillverkning
+1178,Brännmästare,Industriell tillverkning
+1182,Läskedrycksberedare,Industriell tillverkning
+1183,Mältare,Industriell tillverkning
+1184,"Processoperatör, bryggeri",Industriell tillverkning
+1185,Spritberedare,Industriell tillverkning
+1187,Vinberedare,Industriell tillverkning
+1188,Ättiksberedare,Industriell tillverkning
+1191,Glassberedare,Industriell tillverkning
+1193,"Maskinskötare, glasstillverkning",Industriell tillverkning
+1194,"Maskinskötare, mejeri",Industriell tillverkning
+1195,"Processoperatör, mejeri",Industriell tillverkning
+1217,Avionikmekaniker,Hantverk
+1218,Finmekaniker,Hantverk
+1220,Flyginstrumentmekaniker,Hantverk
+1224,Instrumentmekaniker,Hantverk
+1225,Instrumentmontör,Hantverk
+1231,Mätarjusterare,Hantverk
+1233,Finansanalytiker,"Administration, ekonomi, juridik"
+1234,Finanskonsult,"Administration, ekonomi, juridik"
+1239,Internrevisor,"Administration, ekonomi, juridik"
+1243,Revisionschef,Chefer och verksamhetsledare
+1253,Studie- och yrkesvägledare,Pedagogik
+1268,"Maskinoperatör, garnberedning",Industriell tillverkning
+1297,"Maskinställare, textil",Industriell tillverkning
+1301,Vävlagare,Industriell tillverkning
+1306,Solvare,Industriell tillverkning
+1308,Vävare,Industriell tillverkning
+1311,"Stickare, textilindustri",Industriell tillverkning
+1317,Virkmaskinskötare,Industriell tillverkning
+1318,"Avsynare, tyger",Industriell tillverkning
+1325,Mobilkranförare,Bygg och anläggning
+1327,Portalkranförare,Bygg och anläggning
+1329,Tornkranförare,Bygg och anläggning
+1330,Traversförare,Bygg och anläggning
+1332,Liftmaskinist,Bygg och anläggning
+1333,Liftskötare,Bygg och anläggning
+1334,Linbaneskötare,Bygg och anläggning
+1335,"Traktorförare, industri","Transport, distribution, lager"
+1338,Tulltaxerare,"Försäljning, inköp, marknadsföring"
+1339,Arkare,Industriell tillverkning
+1343,"Fanerarbetare, fanertillverkning",Industriell tillverkning
+1347,"Formatsågare, fiberskivor",Industriell tillverkning
+1349,"Limberedare, träfiberindustri",Industriell tillverkning
+1350,"Limmare, fiberskivtillverkning",Industriell tillverkning
+1351,Parkettarbetare,Industriell tillverkning
+1353,"Pressare, spånskivor",Industriell tillverkning
+1354,"Pressare, träfiber, spånskivor",Industriell tillverkning
+1358,Torkskötare,Industriell tillverkning
+1359,Träfiberskivarbetare,Industriell tillverkning
+1364,Gipstekniker,Hälso- och sjukvård
+1369,Tandteknikerbiträde,Hantverk
+1371,Kvalificerad skattehandläggare,"Administration, ekonomi, juridik"
+1376,"Bergarbetare, gruva",Bygg och anläggning
+1377,"Borrare, gruva",Bygg och anläggning
+1381,"Laddare, gruva",Industriell tillverkning
+1383,"Malmlastare, gruva",Bygg och anläggning
+1384,Ortdrivare/Tillredare,Bygg och anläggning
+1386,Skrotare,Bygg och anläggning
+1389,Bergsprängare,Industriell tillverkning
+1390,"Borrförman, berg",Bygg och anläggning
+1392,Stenborrare,Bygg och anläggning
+1393,Tunnelsprängare,Industriell tillverkning
+1395,Brottarbetare,Bygg och anläggning
+1399,Gravstenhuggare,Industriell tillverkning
+1406,Stenarbetare,Industriell tillverkning
+1410,Stenhuggare,Industriell tillverkning
+1414,Ateljésömmerska,Hantverk
+1415,Damskräddare,Hantverk
+1417,Herrskräddare,Hantverk
+1419,Klänningssömmerska,Hantverk
+1422,Ändringsskräddare,Hantverk
+1427,Linnesömmerska,Hantverk
+1429,Skinnsömmerska,Hantverksyrken
+1433,"Barnmorska, vårdavdelning/BB-avdelning",Hälso- och sjukvård
+1434,"Barnmorska, öppen vård/mödravård",Hälso- och sjukvård
+1435,Distriktsbarnmorska,Hälso- och sjukvård
+1439,Försvarsmeteorolog,Naturvetenskap
+1440,Prognosmeteorolog,Naturvetenskapligt arbete
+1443,Befolkningsstatistiker,"Administration, ekonomi, juridik"
+1444,Biostatistiker,"Administration, ekonomi, juridik"
+1445,Demograf,"Administration, ekonomi, juridik"
+1446,Matematisk statistiker,"Administration, ekonomi, juridik"
+1447,Metodstatistiker,"Administration, ekonomi, juridik"
+1448,Miljöstatistiker,"Administration, ekonomi, juridik"
+1451,Chefssjuksköterska,Chefer och verksamhetsledare
+1453,"Sektionschef, sjukhus",Chefer och verksamhetsledare
+1457,Hemsjukvårdare,Hälso- och sjukvård
+1462,Sjuktransportör,Hälso- och sjukvård
+1467,Arbetspsykolog,Hälso- och sjukvård
+1468,Barnpsykolog,Hälso- och sjukvård
+1469,Företagspsykolog,Hälso- och sjukvård
+1473,Klinisk psykolog,Hälso- och sjukvård
+1474,Skolpsykolog,Hälso- och sjukvård
+1475,Barnterapeut,Hälso- och sjukvård
+1477,Gruppterapeut,Hälso- och sjukvård
+1478,Individualterapeut,Hälso- och sjukvård
+1482,Alkohol- och drogterapeut,Yrken med social inriktning
+1493,Habiliteringsassistent,Yrken med social inriktning
+1494,Hemterapeut,Yrken med social inriktning
+1495,Kvinnojoursarbetare,Yrken med social inriktning
+1496,Rehabiliteringsassistent,Yrken med social inriktning
+1497,Ungdomsassistent,Yrken med social inriktning
+1509,Hemvårdsassistent,Socialt arbete
+1518,Lekterapeut,Pedagogik
+1544,Skolvärd/Skolvärdinna,Pedagogik
+1546,Arbetsterapibiträde,Hälso- och sjukvård
+1548,Audiometris,Hälso- och sjukvård
+1549,"Baderska, sjukhem",Hälso- och sjukvård
+1573,Specialisttandläkare,Hälso- och sjukvård
+1575,Fritidsassistent,Yrken med social inriktning
+1577,Fritidsinstruktör,Yrken med social inriktning
+1578,Fritidskonsulent,Yrken med social inriktning
+1580,Ungdomsgårdsföreståndare,Socialt arbete
+1581,"Ungdomskonsulent, fritid",Yrken med social inriktning
+1582,Ungdomsledare,Yrken med social inriktning
+1584,Friskvårdsledare,Yrken med social inriktning
+1593,Chefsarbetsterapeut,Hälso- och sjukvård
+1595,Hjälpmedelskonsulent,Hälso- och sjukvård
+1597,Farmaceut/Apotekare,Hälso- och sjukvård
+1623,Akupunktör,Hälso- och sjukvård
+1624,Bildterapeut,Hälso- och sjukvård
+1626,Homeopat,Hälso- och sjukvård
+1627,Logopedassistent,Hälso- och sjukvård
+1628,Musikterapeut,Hälso- och sjukvård
+1629,Naturterapeut,Hälso- och sjukvård
+1630,Osteopat,Hälso- och sjukvård
+1642,Laboratorieassistent,Naturvetenskap
+1766,Astronom,Naturvetenskap
+1767,Atomfysiker,Naturvetenskap
+1769,Kärnfysiker,Naturvetenskap
+1771,Partikelfysiker,Naturvetenskap
+1772,Plasmafysiker,Naturvetenskapligt arbete
+1773,Radiofysiker,Naturvetenskap
+1774,Sjukhusfysiker,Naturvetenskap
+1775,Strålningsfysiker,Naturvetenskap
+1777,Barntimmeledare,Pedagogik
+1779,"Fritidsledare/Ungdomsledare, församling",Yrken med social inriktning
+1780,Assistent i församlingsarbete,Yrken med social inriktning
+1782,Konsulent på stifts-/nationell nivå,Yrken med social inriktning
+1786,Föreningsinstruktör,Pedagogik
+1790,Socioterapeut,Yrken med social inriktning
+1795,Familjebehandlare,Yrken med social inriktning
+1797,Familjehemssekreterare,Yrken med social inriktning
+1798,Familjerättssekreterare,Yrken med social inriktning
+1799,Familjevårdsinspektör,Socialt arbete
+1801,Fältassistent,Yrken med social inriktning
+1809,"Ungdomssekreterare, socialtjänst",Yrken med social inriktning
+1810,Vårdnadsutredare,Socialt arbete
+1811,Ambulanssjuksköterska,Hälso- och sjukvård
+1812,Anestesisjuksköterska,Hälso- och sjukvård
+1813,Intensivvårdssjuksköterska,Hälso- och sjukvård
+1820,"Barnsjuksköterska, mottagning/vårdcentral",Hälso- och sjukvård
+1821,"Barnsjuksköterska, vårdavdelning",Hälso- och sjukvård
+1823,"Sjuksköterska, barnavårdscentral",Hälso- och sjukvård
+1824,Skolsköterska,Hälso- och sjukvård
+1826,Berggrundsgeolog,Naturvetenskap
+1827,Geokemist,Naturvetenskap
+1828,Gruvgeolog,Naturvetenskap
+1829,Hydrogeolog,Naturvetenskap
+1830,Kvartärgeolog,Naturvetenskap
+1831,Paleontolog,Naturvetenskap
+1832,Seismolog,Naturvetenskapligt arbete
+1833,Försäkringsaktuarie,Naturvetenskap
+1834,Försäkringsmatematiker,Naturvetenskap
+1835,Matematiker,Naturvetenskap
+1836,Analytisk kemist,Naturvetenskap
+1837,Biokemist,Naturvetenskap
+1840,Organisk kemist,Naturvetenskap
+1841,Processkemist,Naturvetenskap
+1842,Sjukhuskemist,Naturvetenskap
+1843,Ytkemist,Naturvetenskapligt arbete
+1846,Officiell veterinär,Hälso- och sjukvård
+1847,Distriktsveterinär,Hälso- och sjukvård
+1848,Djurhälsoveterinär,Hälso- och sjukvård
+1850,Epizootolog,Hälso- och sjukvård
+1853,Klinikveterinär,Hälso- och sjukvård
+1855,Laboratorieveterinär,Hälso- och sjukvård
+1856,Länsveterinär,Hälso- och sjukvård
+1859,Stadsveterinär,Hälso- och sjukvård
+1860,Hundpsykolog,Naturbruk
+1862,Veterinärassistent,Hälso- och sjukvård
+1865,Kostkonsulent,"Hotell, restaurang, storhushåll"
+1874,Smärtsjuksköterska,Hälso- och sjukvård
+1880,"Organisationssekreterare, intresseorganisation","Administration, ekonomi, juridik"
+1884,"Antagningssekreterare, utbildning","Administration, ekonomi, juridik"
+1890,Departementssekreterare,"Administration, ekonomi, juridik"
+1891,Integrationshandläggare,Yrken med social inriktning
+1892,Kommunhandläggare,"Administration, ekonomi, juridik"
+1893,Kommunsekreterare,"Administration, ekonomi, juridik"
+1894,Kriminalvårdsinspektör,Chefer och verksamhetsledare
+1896,Kultursekreterare,"Administration, ekonomi, juridik"
+1897,Landstingssekreterare,"Administration, ekonomi, juridik"
+1902,Näringslivssekreterare/Näringslivsutvecklare,"Administration, ekonomi, juridik"
+1905,Samhällsplanerare,"Administration, ekonomi, juridik"
+1908,Skolsekreterare,"Administration, ekonomi, juridik"
+1909,"Inspektör, Socialstyrelsen","Administration, ekonomi, juridik"
+1911,Utredningssekreterare,"Administration, ekonomi, juridik"
+1914,Djurskyddsinspektör,Naturvetenskapligt arbete
+1916,Hälsovårdsinspektör,Naturvetenskap
+1919,Miljöhandläggare,Naturvetenskap
+1920,Miljöingenjör,Naturvetenskap
+1921,Miljöinspektör,Naturvetenskap
+1922,Miljösamordnare/Miljökoordinator,Naturvetenskap
+1923,Miljöskyddschef,Naturvetenskap
+1925,Miljövårdsingenjör,Naturvetenskap
+1926,Naturvårdsingenjör,Naturvetenskap
+1927,Miljöcontroller,Naturvetenskap
+1933,Vårdutvecklare,"Administration, ekonomi, juridik"
+1954,"Sjuksköterska, diagnostisk radiologi",Hälso- och sjukvård
+1956,Näringsforskare,Naturvetenskap
+1960,"Laboratoriebiträde, fys.lab.",Hälso- och sjukvård
+1961,"Laboratoriebiträde, kem.lab.",Hälso- och sjukvård
+1962,"Laboratoriebiträde, sjukhus",Hälso- och sjukvård
+1966,Omsorgskurator,Yrken med social inriktning
+1967,Primärvårdskurator,Yrken med social inriktning
+1968,Sjukhuskurator,Socialt arbete
+1969,Skolkurator,Yrken med social inriktning
+1970,Familjepedagog,Socialt arbete
+1971,Frivårdschef,Socialt arbete
+1972,Frivårdshandläggare,Yrken med social inriktning
+1984,Dövblindkonsulent,"Administration, ekonomi, juridik"
+1985,Dövkonsulent,"Administration, ekonomi, juridik"
+1989,Synkonsulent,"Administration, ekonomi, juridik"
+2001,Ledsagare,Yrken med social inriktning
+2005,Ambassadör,Chefer och verksamhetsledare
+2010,"Fondchef, statlig",Chefer och verksamhetsledare
+2011,Generaldirektör,Chefer och verksamhetsledare
+2012,Generalkonsul,Chefer och verksamhetsledare
+2022,Förbundschef,Chefer och verksamhetsledare
+2024,Förbundsordförande,Chefer och verksamhetsledare
+2025,"Förhandlingschef, organisation",Chefer och verksamhetsledare
+2026,Generalsekreterare,Chefer och verksamhetsledare
+2027,"Kanslichef, organisation",Chefer och verksamhetsledare
+2032,"Verksamhetschef, hälso- och sjukvård",Chefer och verksamhetsledare
+2033,"Klinikchef, tandvård/Verksamhetschef, tandvård",Chefer och verksamhetsledare
+2034,"Områdeschef, barnomsorg",Chefer och verksamhetsledare
+2035,"Enhetschef, hemtjänst/Områdeschef, hemtjänst",Chefer och verksamhetsledare
+2036,"Områdeschef, äldre- och handikappomsorg",Chefer och verksamhetsledare
+2043,Äldreomsorgschef,Chefer och verksamhetsledare
+2046,Laboratoriechef,Chefer och verksamhetsledare
+2050,"Föreståndare, äldreboende",Chefer och verksamhetsledare
+2053,Servicehusföreståndare,Chefer och verksamhetsledare
+2059,Flyktingsamordnare/Flyktingkonsulent,Socialt arbete
+2061,Invandrarkonsulent,Yrken med social inriktning
+2070,Stiftsdiakon,Yrken med social inriktning
+2071,Pedagogassistent,Pedagogik
+2079,Målare,Bygg och anläggning
+2092,Båtinredare,Hantverksyrken
+2098,Kakelugnsmakare,Bygg och anläggning
+2101,Ugnsmurare,Bygg och anläggning
+2112,Domprost,Socialt arbete
+2113,Komminister,Yrken med social inriktning
+2115,Kyrkoherde,Chefer och verksamhetsledare
+2118,Sjukhuspräst,Socialt arbete
+2120,Stiftsadjunkt,Yrken med social inriktning
+2122,Baptistpastor,Socialt arbete
+2123,"Evangelist, resepastor",Yrken med social inriktning
+2125,"Församlingsföreståndare, frikyrka",Yrken med social inriktning
+2130,Kaplan,Yrken med social inriktning
+2134,Imam,Yrken med social inriktning
+2141,Postterminalarbetare,"Transport, distribution, lager"
+2152,Teaterkassör,"Försäljning, inköp, marknadsföring"
+2155,Kassapersonal,"Försäljning, inköp, marknadsföring"
+2159,Dopplackerare,Industriell tillverkning
+2160,"Emaljerare, lackering",Industriell tillverkning
+2161,Lackerare,Industriell tillverkning
+2164,"Maskinskötare, lackering",Industriell tillverkning
+2165,Möbellackerare,Industriell tillverkning
+2173,"Expeditör, spedition","Transport, distribution, lager"
+2174,Förtullare,Transport
+2178,Tulldeklarant,"Transport, distribution, lager"
+2180,Tullombud,Transport
+2183,Folkbokföringshandläggare,"Administration, ekonomi, juridik"
+2184,Kanslist,"Administration, ekonomi, juridik"
+2189,Distributionsassistent,"Transport, distribution, lager"
+2198,Kontorsbiträde,"Administration, ekonomi, juridik"
+2200,Lagerkontorist,"Transport, distribution, lager"
+2201,Leveransbevakare,"Transport, distribution, lager"
+2204,Offertkontorist,"Försäljning, inköp, marknadsföring"
+2207,Personalkontorist,"Administration, ekonomi, juridik"
+2208,Personalredogörare,"Administration, ekonomi, juridik"
+2209,Planeringskontorist,"Administration, ekonomi, juridik"
+2211,Skeppningsassistent,"Administration, ekonomi, juridik"
+2212,Skeppningskontorist,"Administration, ekonomi, juridik"
+2215,Statistikkontorist,"Administration, ekonomi, juridik"
+2216,Verkstadskontorist,"Administration, ekonomi, juridik"
+2223,Godsmottagare,"Transport, distribution, lager"
+2233,Terminalarbetare,"Transport, distribution, lager"
+2234,Uppackare/Furnerare,"Transport, distribution, lager"
+2243,Lagerplanerare,"Transport, distribution, lager"
+2249,Dealer,"Hotell, restaurang, storhushåll"
+2250,Bingofunktionär/Bingovärd/Bingovärdinna,"Hotell, restaurang, storhushåll"
+2275,Kioskbiträde,"Försäljning, inköp, marknadsföring"
+2276,Konditoribiträde,"Hotell, restaurang, storhushåll"
+2280,Reservdelsspecialist/Bildelsspecialist,"Installation, drift, underhåll"
+2282,Båtförsäljare,"Försäljning, inköp, marknadsföring"
+2283,Husvagnsförsäljare,"Försäljning, inköp, marknadsföring"
+2284,"Butikssäljare/Medarbetare, dagligvaror","Försäljning, inköp, marknadsföring"
+2285,"Charkuteriarbetare, butik","Försäljning, inköp, marknadsföring"
+2289,Butiksdemonstratör,"Försäljning, inköp, marknadsföring"
+2291,Kundtjänstmedarbetare,"Försäljning, inköp, marknadsföring"
+2297,Parkettläggare,Bygg och anläggning
+2303,Annonschef,"Försäljning, inköp, marknadsföring"
+2304,Annonskonsulent,"Försäljning, inköp, marknadsföring"
+2306,Biluthyrare,"Försäljning, inköp, marknadsföring"
+2312,Stuguthyrare,"Försäljning, inköp, marknadsföring"
+2313,Uthyrningschef,Chefer och verksamhetsledare
+2315,Abonnemangsförsäljare,"Försäljning, inköp, marknadsföring"
+2319,Bantekniker,Bygg och anläggning
+2325,Beläggningsarbetare,Bygg och anläggning
+2339,Plantör,Naturbruk
+2345,Växtskötare,Naturbruk
+2350,Utsättarbiträde,Bygg och anläggning
+2351,Demonteringsarbetare/Rivningsarbetare,Bygg och anläggning
+2352,Underhållsarbetare,Bygg och anläggning
+2356,Ekotoxikolog,Naturvetenskap
+2357,"Forskare, farmakologi",Naturvetenskap
+2358,Läkemedelsinspektör,Naturvetenskap
+2359,Toxikolog,Naturvetenskapligt arbete
+2360,Mannekäng,"Försäljning, inköp, marknadsföring"
+2361,Bilglasmontör,Hantverk
+2364,Glas- och metallmontör,Hantverk
+2367,Isoleringsmontör,Bygg och anläggning
+2369,Ventilationsisolerare,Bygg och anläggning
+2374,"Dammskötare, fiskodling",Naturbruk
+2375,Fiskmästare,Naturbruk
+2376,Fiskodlingsarbetare,Naturbruk
+2377,Musselodlare,Naturbruk
+2378,Vattenbrukare,Naturbruk
+2379,Fiskerikontrollant,"Administration, ekonomi, juridik"
+2380,Fiskeskeppare,Naturbruk
+2386,"Fastighetstekniker/Drifttekniker, fastighet","Installation, drift, underhåll"
+2393,Kyrkvaktmästare,"Installation, drift, underhåll"
+2399,Kronoassistent,"Administration, ekonomi, juridik"
+2402,Inkasserare,"Administration, ekonomi, juridik"
+2410,"Metodanalytiker, IT",Data/IT
+2411,Systemanalytiker/Systemutredare,Data/IT
+2413,Systemdesigner,Data/IT
+2419,Systemutvecklare/Programmerare,Data/IT
+2421,Databasdesigner,Data/IT
+2422,Databastekniker,Data/IT
+2423,Databasutvecklare,Data/IT
+2435,Arkivföreståndare,"Kultur, media, design"
+2436,Arkivråd,"Kultur, media, design"
+2438,Bildarkivarie,"Kultur, media, design"
+2439,Filmarkivarie,"Kultur, media, design"
+2440,Konstintendent,"Kultur, media, design"
+2446,Bibliotekskonsulent,"Kultur, media, design"
+2453,Skolbibliotekarie,"Kultur, media, design"
+2456,Antikvarie,"Kultur, media, design"
+2459,Museiintendent,"Kultur, media, design"
+2464,Informatikerassistent,"Administration, ekonomi, juridik"
+2466,Arkivkanslist,"Administration, ekonomi, juridik"
+2467,Informatiker,"Kultur, media, design"
+2475,Butikskontrollant,Säkerhet och bevakning
+2477,Flygplatskontrollant,Säkerhet och bevakning
+2482,Ordningsvakt,Säkerhet och bevakning
+2483,Gränskontrollant/Passkontrollant,Säkerhetsarbete
+2486,Skyddsvakt,Säkerhet och bevakning
+2489,Säkerhetsvakt,Säkerhet och bevakning
+2494,Garagevakt,Säkerhet och bevakning
+2495,Trafikvakt,Säkerhet och bevakning
+2496,Trafikvärd/Taxivärd,Transport
+2497,Trafikövervakare,Säkerhet och bevakning
+2503,Kriminalvårdare,Säkerhet och bevakning
+2506,Brovakt,"Transport, distribution, lager"
+2514,Kommunikationstekniker,Data/IT
+2515,Nätverksadministratör,Data/IT
+2516,Nätverksansvarig,Data/IT
+2519,Nätverksoperatör,Data/IT
+2523,Webbansvarig/Webbstrateg,Data/IT
+2525,Webmaster,Data/IT
+2526,Aktieanalytiker,"Administration, ekonomi, juridik"
+2527,Aktiemäklare,"Administration, ekonomi, juridik"
+2532,Institutionsmäklare,"Administration, ekonomi, juridik"
+2537,Placeringsrådgivare,"Administration, ekonomi, juridik"
+2538,Valutahandlare,"Administration, ekonomi, juridik"
+2545,Inköpsingenjör,Yrken med teknisk inriktning
+2546,Inköpsledare,"Försäljning, inköp, marknadsföring"
+2547,Inköpsplanerare,Yrken med teknisk inriktning
+2548,Inköpstekniker,"Försäljning, inköp, marknadsföring"
+2549,Uppköpare,"Försäljning, inköp, marknadsföring"
+2551,"Fälttjänsteman, försäkringar","Administration, ekonomi, juridik"
+2552,Försäkringskonsulent,"Administration, ekonomi, juridik"
+2554,Försäkringsombud,"Administration, ekonomi, juridik"
+2555,Försäkringsrådgivare/Försäkringssäljare,"Administration, ekonomi, juridik"
+2556,Försäkringsspecialist,"Administration, ekonomi, juridik"
+2557,Försäkringshandläggare,"Administration, ekonomi, juridik"
+2558,Försäkringstjänsteman,"Administration, ekonomi, juridik"
+2559,Bilskadereglerare,"Administration, ekonomi, juridik"
+2561,Civilskadereglerare,"Administration, ekonomi, juridik"
+2562,Fältskadereglerare,"Administration, ekonomi, juridik"
+2563,Försäkringsutredare,"Administration, ekonomi, juridik"
+2564,Personskadereglerare,"Administration, ekonomi, juridik"
+2565,"Besiktningsingenjör, försäkring","Administration, ekonomi, juridik"
+2566,"Bilskadeinspektör, försäkring","Administration, ekonomi, juridik"
+2567,Båtbesiktningsman,"Administration, ekonomi, juridik"
+2568,Båtskadeinspektör,"Administration, ekonomi, juridik"
+2571,"Skadeingenjör, försäkring","Administration, ekonomi, juridik"
+2573,Skadetekniker,"Administration, ekonomi, juridik"
+2574,"Riskingenjör, försäkring","Administration, ekonomi, juridik"
+2577,Fastighetsförmedlare,Yrken med teknisk inriktning
+2578,Bostadsförvaltare,Yrken med teknisk inriktning
+2580,Bostadsintendent,Yrken med teknisk inriktning
+2582,Fastighetsassistent,Yrken med teknisk inriktning
+2584,Fastighetsinspektör,Yrken med teknisk inriktning
+2585,Fastighetsintendent,Yrken med teknisk inriktning
+2586,Fastighetskamrer,Yrken med teknisk inriktning
+2587,Fastighetssekreterare,Yrken med teknisk inriktning
+2589,Hyresintendent,Tekniskt arbete
+2590,Hyreskonsulent,Yrken med teknisk inriktning
+2591,Områdesförvaltare,Yrken med teknisk inriktning
+2598,Internationell säljare,"Försäljning, inköp, marknadsföring"
+2601,Systemsäljare,"Försäljning, inköp, marknadsföring"
+2603,Innesäljare,"Försäljning, inköp, marknadsföring"
+2606,Läkemedelskonsulent,"Försäljning, inköp, marknadsföring"
+2607,Mediasäljare,"Försäljning, inköp, marknadsföring"
+2609,Säljkonsulent,"Försäljning, inköp, marknadsföring"
+2610,Säljledare,"Försäljning, inköp, marknadsföring"
+2613,Värderingsassistent,"Administration, ekonomi, juridik"
+2615,Byggnadssmed,Hantverk
+2619,Klensmed,Hantverksyrken
+2624,Smidesmekaniker,Hantverk
+2625,Smidesoperatör,Industriell tillverkning
+2627,Verktygssmed,Hantverk
+2629,Bänkarbetare,Industriell tillverkning
+2631,"Modellmakare, metall",Industriell tillverkning
+2639,Automatställare,Industriell tillverkning
+2640,Maskinställare,Industriell tillverkning
+2641,"Riggare, verktygsmaskiner",Industriell tillverkning
+2645,Verktygsställare,Industriell tillverkning
+2656,Gradare,Industriell tillverkning
+2673,Tidningsbud/Tidningsdistributör,"Transport, distribution, lager"
+2675,Reklamdistributör/Reklamutdelare,"Transport, distribution, lager"
+2692,Automatsvarvare,Industriell tillverkning
+2695,Punktsvetsare,Industriell tillverkning
+2697,Robotsvetsare,Industriell tillverkning
+2698,Svetsoperatör/Automatsvetsare,Industriell tillverkning
+2700,"Automatpressare, metall",Industriell tillverkning
+2702,"Excenterpressare/Pressoperatör, metallarbete",Industriell tillverkning
+2706,"Präglare, metall",Industriell tillverkning
+2707,"Bandsågare, metall",Industriell tillverkning
+2708,"Kallsågare, metall",Industriell tillverkning
+2717,IT-säkerhetschef,Data/IT
+2718,"Säkerhetsadministratör, IT",Data/IT
+2719,"Säkerhetsanalytiker, IT",Data/IT
+2720,"Säkerhetsansvarig, IT",Data/IT
+2727,Gassvetsare,Industriell tillverkning
+2730,Spårsvetsare,Industriell tillverkning
+2736,Auktionskommissarie,"Försäljning, inköp, marknadsföring"
+2737,Auktionsutropare,"Försäljning, inköp, marknadsföring"
+2738,Kreditberedare,"Administration, ekonomi, juridik"
+2739,Kreditbevakare,"Försäljning, inköp, marknadsföring"
+2740,Kreditchef,"Administration, ekonomi, juridik"
+2741,Kreditman,"Administration, ekonomi, juridik"
+2742,Kreditrådgivare,"Administration, ekonomi, juridik"
+2744,Orderfördelare,"Försäljning, inköp, marknadsföring"
+2747,Orderplanerare,"Försäljning, inköp, marknadsföring"
+2749,Prissättare,"Försäljning, inköp, marknadsföring"
+2752,"Handelsagent, partihandel","Försäljning, inköp, marknadsföring"
+2753,Exportspeditör,"Försäljning, inköp, marknadsföring"
+2754,Flygspeditör,"Försäljning, inköp, marknadsföring"
+2755,Importspeditör,"Försäljning, inköp, marknadsföring"
+2756,Speditionsförman,"Försäljning, inköp, marknadsföring"
+2757,Speditionstjänsteman,"Försäljning, inköp, marknadsföring"
+2758,Fartygsklarerare,"Försäljning, inköp, marknadsföring"
+2769,Skeppningsplanerare,"Försäljning, inköp, marknadsföring"
+2770,Transportadministratör,"Försäljning, inköp, marknadsföring"
+2771,Transportingenjör,"Försäljning, inköp, marknadsföring"
+2773,Transportsamordnare,"Transport, distribution, lager"
+2774,Befraktare,"Försäljning, inköp, marknadsföring"
+2775,Linjeagent,"Försäljning, inköp, marknadsföring"
+2776,Rederiagent,"Försäljning, inköp, marknadsföring"
+2778,Fortbildningssekreterare,"Administration, ekonomi, juridik"
+2779,Kursadministratör,"Administration, ekonomi, juridik"
+2780,Studieadministratör,"Administration, ekonomi, juridik"
+2781,Studieassistent,"Administration, ekonomi, juridik"
+2782,Studiekonsulent,"Administration, ekonomi, juridik"
+2783,Studieorganisatör,"Administration, ekonomi, juridik"
+2784,Studiesekreterare,"Administration, ekonomi, juridik"
+2785,Utbildningsassistent,"Administration, ekonomi, juridik"
+2787,Administrativ assistent,"Administration, ekonomi, juridik"
+2788,Direktionssekreterare,"Administration, ekonomi, juridik"
+2790,VD-sekreterare,"Administration, ekonomi, juridik"
+2791,Boupptecknare,"Administration, ekonomi, juridik"
+2794,Inkodare,"Administration, ekonomi, juridik"
+2799,Advokatsekreterare,"Administration, ekonomi, juridik"
+2804,"Expeditionsföreståndare, sjukvård","Administration, ekonomi, juridik"
+2810,Hårdlödare,Industriell tillverkning
+2813,Mjuklödare,Industriell tillverkning
+2827,"Stansare, tunnplåt",Industriell tillverkning
+2828,Fasadmontör,Bygg och anläggning
+2837,Fartygsplåtslagare,Industriell tillverkning
+2839,Grovplåtnitare,Industriell tillverkning
+2849,Metallkonstruktionsmontör,Industriell tillverkning
+2853,"Liftbyggare/Liftmontör/Montageledare, liftar",Industriell tillverkning
+2855,Anläggningsdykare,Bygg och anläggning
+2856,Bärgningsdykare,Bygg och anläggning
+2859,Krossverksmaskinist,Industriell tillverkning
+2860,"Kvarnskötare, stenkross",Industriell tillverkning
+2861,"Sorteringsverksskötare, stenkross",Industriell tillverkning
+2862,Stenkrossmaskinist,Industriell tillverkning
+2863,Stenkrossmatare,Industriell tillverkning
+2864,"Anrikningsarbetare, malm",Industriell tillverkning
+2873,Malmkrosskötare,Industriell tillverkning
+2881,Mätaravläsare,"Installation, drift, underhåll"
+2883,Avloppstekniker,Sanering och renhållning
+2888,Stationsarbetare,Sanering och renhållning
+2890,Snöskottare,Sanering och renhållning
+2891,"Granskare, revision","Administration, ekonomi, juridik"
+2892,Granskningsman,"Administration, ekonomi, juridik"
+2893,Revisionsbiträde,"Administration, ekonomi, juridik"
+2894,Siffergranskare,"Administration, ekonomi, juridik"
+2895,Bokförare,"Administration, ekonomi, juridik"
+2897,Kamrer,"Administration, ekonomi, juridik"
+2899,Maskinbokförare,"Administration, ekonomi, juridik"
+2900,Redovisningsman,"Administration, ekonomi, juridik"
+2901,Badbevakare,Säkerhet och bevakning
+2902,Simhallsvakt,Säkerhet och bevakning
+2903,Strandvakt,Säkerhet och bevakning
+2906,Kärnborrare,Bygg och anläggning
+2910,IT-metodansvarig,Data/IT
+2915,IT-samordnare,Data/IT
+2917,IT-utredare,Data/IT
+2918,Systemadministratör,Data/IT
+2919,Systemförvaltare,Data/IT
+2923,Karusellsvarvare,Industriell tillverkning
+2926,Supportsvarvare,Industriell tillverkning
+2930,Verkstadsmekaniker/Verkstadstekniker,Industriell tillverkning
+2935,"Avsynare, gjutgods",Industriell tillverkning
+2938,"Kontrolloperatör, metallprodukter",Yrken med teknisk inriktning
+2939,"Kvalitetsmätare, metallprodukter",Yrken med teknisk inriktning
+2940,"Mättekniker, metallprodukter",Yrken med teknisk inriktning
+2959,Bildemontör,Sanering och renhållning
+2962,"Avdelningschef, bank","Administration, ekonomi, juridik"
+2963,"Gruppföreståndare, bank","Administration, ekonomi, juridik"
+2965,Lånechef,Chefer och verksamhetsledare
+2968,"Notariattjänsteman, bank","Försäljning, inköp, marknadsföring"
+2969,Företagsrådgivare,"Administration, ekonomi, juridik"
+2974,Konstgjutare,Industriell tillverkning
+2976,Tenngjutare,Industriell tillverkning
+2977,Vaxgjutare,Industriell tillverkning
+2982,Beställningsfaktor,"Försäljning, inköp, marknadsföring"
+2983,Byggnadskalkylator/Anbudsingenjör,Bygg och anläggning
+2988,Offertberedare,"Försäljning, inköp, marknadsföring"
+2989,Offertchef,"Försäljning, inköp, marknadsföring"
+2990,Offertingenjör,"Försäljning, inköp, marknadsföring"
+2993,Trycksaksfaktor,Industriell tillverkning
+2995,Artistbokare,"Försäljning, inköp, marknadsföring"
+2996,Idrottsagent/Sportagent,"Försäljning, inköp, marknadsföring"
+2997,Litterär agent,"Försäljning, inköp, marknadsföring"
+2998,Manager,"Försäljning, inköp, marknadsföring"
+2999,Musikagent,"Försäljning, inköp, marknadsföring"
+3000,Avgjutare,Industriell tillverkning
+3003,Kokillgjutare,Industriell tillverkning
+3005,"Maskinformare, gjuteri",Industriell tillverkning
+3007,Pressgjutare,Industriell tillverkning
+3008,"Sandberedare, gjuteri",Industriell tillverkning
+3032,Sinterblandare,"Installation, drift, underhåll"
+3045,"Ugnsskötare, stålverk","Installation, drift, underhåll"
+3051,Rördragare,Industriell tillverkning
+3054,"Trådspolare, metall",Industriell tillverkning
+3065,Supporttryckare,Industriell tillverkning
+3066,Trycksvarvare,Industriell tillverkning
+3068,Metallduksvävare,Industriell tillverkning
+3070,Bokföringskontorist,"Administration, ekonomi, juridik"
+3071,Budgetassistent,"Administration, ekonomi, juridik"
+3072,Ekonomikontorist,"Administration, ekonomi, juridik"
+3073,Fakturakontrollant,"Administration, ekonomi, juridik"
+3074,Förvaltningsassistent,"Administration, ekonomi, juridik"
+3076,Redovisningsassistent,"Administration, ekonomi, juridik"
+3081,Avlöningskontorist,"Administration, ekonomi, juridik"
+3083,Löneadministratör,"Administration, ekonomi, juridik"
+3084,Löneassistent/Lönekontorist,"Administration, ekonomi, juridik"
+3097,"Driftledare, IT",Data/IT
+3107,Maskinvalsare,Industriell tillverkning
+3114,Valsare,Industriell tillverkning
+3116,"Värmare, valsverk",Industriell tillverkning
+3118,Assessor,"Administration, ekonomi, juridik"
+3120,Domstolsjurist,"Administration, ekonomi, juridik"
+3121,Fiskal,"Administration, ekonomi, juridik"
+3124,Hovrättsassessor,"Administration, ekonomi, juridik"
+3129,"Jurist, förvaltningsdomstol","Administration, ekonomi, juridik"
+3130,"Jurist, specialdomstol","Administration, ekonomi, juridik"
+3132,Kammarrättsassessor,"Administration, ekonomi, juridik"
+3139,Rådman,"Administration, ekonomi, juridik"
+3141,Tingsnotarie/Notarie,"Administration, ekonomi, juridik"
+3144,Assistentåklagare,"Administration, ekonomi, juridik"
+3145,Chefsåklagare,"Administration, ekonomi, juridik"
+3148,Kammaråklagare,"Administration, ekonomi, juridik"
+3154,Åklagarassistent,"Administration, ekonomi, juridik"
+3155,Överåklagare,"Administration, ekonomi, juridik"
+3156,Brottmålsadvokat,"Administration, ekonomi, juridik"
+3158,Tvistemålsadvokat,"Administration, ekonomi, juridik"
+3194,Konferenstolk,"Kultur, media, design"
+3197,Rättstolk,"Kultur, media, design"
+3198,Sjukvårdstolk,"Kultur, media, design"
+3199,Teckenspråkstolk/Dövblindtolk,"Kultur, media, design"
+3202,Skrivtolk/Vuxendövtolk,"Kultur, media, design"
+3203,Översättare,"Kultur, media, design"
+3204,Språkforskare,"Kultur, media, design"
+3210,Ekonometriker,"Administration, ekonomi, juridik"
+3212,Samhällsekonom,"Administration, ekonomi, juridik"
+3214,Marinarkeolog,"Administration, ekonomi, juridik"
+3221,Slöjdare,Hantverk
+3222,Träslöjdare,Hantverksyrken
+3223,Träsnidare,Hantverk
+3224,Brodös,Hantverksyrken
+3228,Handvävare,Hantverk
+3234,Preparator,"Kultur, media, design"
+3236,Textilvårdare,Hantverksyrken
+3239,"Avsynare, glas- och keramikprodukter",Hantverksyrken
+3240,Blockgjutare,Hantverksyrken
+3242,Drejare,Hantverk
+3244,"Formgjutare, keramik",Hantverk
+3245,Gipsgjutare,Hantverk
+3246,"Gjutare, keramik",Hantverk
+3250,Kakelformare,Hantverk
+3255,"Modellgjutare, keramik",Hantverk
+3256,"Modellör, keramik",Hantverk
+3272,Konstnär,"Kultur, media, design"
+3277,Textilkonstnär,"Kultur, media, design"
+3297,Musikalartist,"Kultur, media, design"
+3302,Kriminolog,"Administration, ekonomi, juridik"
+3303,Rättssociolog,"Administration, ekonomi, juridik"
+3305,Designer,"Kultur, media, design"
+3307,Industridesigner,"Kultur, media, design"
+3327,Redaktionssekreterare,"Kultur, media, design"
+3328,Redaktör,"Kultur, media, design"
+3333,Taltidningsredaktör,"Kultur, media, design"
+3346,"Sångare, klassisk musik","Kultur, media, design"
+3351,"Arrangör, musik","Kultur, media, design"
+3355,Tonsättare,"Kultur, media, design"
+3358,Orkesterledare,"Kultur, media, design"
+3362,Kantor,"Kultur, media, design"
+3377,Konsertmästare,"Kultur, media, design"
+3404,Regiassistent,"Kultur, media, design"
+3410,Garvare/Skinnberedare,Hantverksyrken
+3413,Pälsskinnberedare,Hantverk
+3416,Råhudsarbetare,Industriell tillverkning
+3422,Rektor,Chefer och verksamhetsledare
+3423,Skolchef,Chefer och verksamhetsledare
+3424,Skoldirektör,Chefer och verksamhetsledare
+3427,Studierektor,Chefer och verksamhetsledare
+3428,Utbildningsintendent,Chefer och verksamhetsledare
+3464,Polisassistent,Säkerhet och bevakning
+3465,"Inspektör, Polisen",Säkerhet och bevakning
+3466,"Kommissarie, Polisen",Säkerhet och bevakning
+3470,Cykelbud,Transport
+3473,Motorcykelbud,Transport
+3485,Distriktsinstruktör/Distriktstränare,Pedagogiskt arbete
+3486,Distriktskonsulent,Pedagogik
+3494,Idrottsinstruktör/Idrottstränare,Pedagogik
+3496,Idrottspedagog,Pedagogik
+3500,Motionskonsulent,Pedagogik
+3507,Sportchef,Pedagogiskt arbete
+3509,Sportledare,Pedagogiskt arbete
+3512,Ungdomsinstruktör/Ungdomstränare,Pedagogik
+3519,Radioexpeditör,"Administration, ekonomi, juridik"
+3528,Ljudassistent,"Kultur, media, design"
+3529,Ljudbandstekniker,"Kultur, media, design"
+3531,Ljudingenjör,"Kultur, media, design"
+3532,"Mixare, ljudtekniker","Kultur, media, design"
+3535,Belysningstekniker,"Kultur, media, design"
+3537,Ljusdesigner,"Kultur, media, design"
+3581,Akrobat,"Kultur, media, design"
+3583,Lindansare,"Kultur, media, design"
+3584,Stuntman,"Kultur, media, design"
+3587,Hörselvårdsingenjör/Hörselingenjör,Tekniskt arbete
+3588,Hörselvårdstekniker,Yrken med teknisk inriktning
+3590,Röntgentekniker,Yrken med teknisk inriktning
+3591,Sjukhusingenjör,Yrken med teknisk inriktning
+3592,Sjukhustekniker,Yrken med teknisk inriktning
+3594,Fortbildningskonsulent,Pedagogik
+3596,Förskolekonsulent,Pedagogik
+3599,Hörselvårdskonsulent,Pedagogik
+3602,Läromedelsintendent,Pedagogik
+3605,Skolkonsulent,Pedagogiskt arbete
+3607,Studieinstruktör,Pedagogiskt arbete
+3610,Undervisningsråd,"Administration, ekonomi, juridik"
+3614,Körledare,"Kultur, media, design"
+3617,Musikpedagog/Musiklärare,Pedagogik
+3623,Museilektor,Pedagogik
+3625,Kursutvecklare,Pedagogik
+3629,"Utbildningskonsulent, företag",Pedagogik
+3630,Utbildningsledare,Pedagogik
+3633,"Utbildningsplanerare, företag",Pedagogik
+3635,Datainstruktör,Pedagogik
+3637,Datapedagog/IT-pedagog/Datautbildare,Pedagogiskt arbete
+3638,Dispatcher,Data/IT
+3645,Trafikpedagog,Pedagogik
+3646,"Utbildningsledare, trafikskola",Pedagogik
+3647,Distriktsstudieledare,Pedagogik
+3649,Musikhandledare,Pedagogiskt arbete
+3651,Studieledare,Pedagogik
+3652,Länshemslöjdskonsulent,Pedagogiskt arbete
+3654,Dramalärare/Dramapedagog,Pedagogik
+3670,Kapellmästare,"Kultur, media, design"
+3673,Notskrivare,"Kultur, media, design"
+3686,Entertainer,"Kultur, media, design"
+3688,Imitatör,"Kultur, media, design"
+3690,Stand-up-komiker,"Kultur, media, design"
+3692,Trollkarl,"Kultur, media, design"
+3700,Konferencier,"Kultur, media, design"
+3703,Programledare,"Kultur, media, design"
+3704,Programpresentatör,"Kultur, media, design"
+3706,Läkepedagog,Pedagogik
+3709,Röstpedagog,Pedagogik
+3711,Sjöbevakningsassistent,Säkerhetsarbete
+3712,Driftkopplingstekniker,"Kultur, media, design"
+3718,OB-tekniker,"Kultur, media, design"
+3721,Ortopedtekniker,Yrken med teknisk inriktning
+3722,Dentaltekniker,Tekniskt arbete
+3723,Laboratorietandtekniker,Tekniskt arbete
+3726,Gatuförsäljare,"Försäljning, inköp, marknadsföring"
+3727,Hemförsäljare,"Försäljning, inköp, marknadsföring"
+3817,"Filosof, forskare","Administration, ekonomi, juridik"
+3818,Framtidsforskare,"Administration, ekonomi, juridik"
+3819,Fredsforskare,"Administration, ekonomi, juridik"
+3821,"Historiker, forskare","Administration, ekonomi, juridik"
+3822,"Humanist, forskare","Administration, ekonomi, juridik"
+3823,Teologisk forskare,"Administration, ekonomi, juridik"
+3825,Patinerare,Hantverk
+3826,AD-assistent,"Försäljning, inköp, marknadsföring"
+3829,Animatör,"Kultur, media, design"
+3839,Tatuerare,"Kultur, media, design"
+3849,"Dekorationsmålare, skyltning","Kultur, media, design"
+3853,Dekormålare,"Kultur, media, design"
+3855,Reklamtextare,"Kultur, media, design"
+3860,Lektör,"Administration, ekonomi, juridik"
+3866,Annonsproducent,"Administration, ekonomi, juridik"
+3870,Korrekturläsare,"Administration, ekonomi, juridik"
+3874,Dramaturg,"Kultur, media, design"
+3877,Manusförfattare,"Kultur, media, design"
+3883,Informationskonsult,"Administration, ekonomi, juridik"
+3885,Informationssekreterare,"Administration, ekonomi, juridik"
+3886,Pressekreterare,"Administration, ekonomi, juridik"
+3888,"Produktionsplanerare: kultur, media, film","Kultur, media, design"
+3890,Bildredaktör,"Kultur, media, design"
+3898,IT-producent,"Kultur, media, design"
+3900,Attributör,"Kultur, media, design"
+3901,Studioman,"Kultur, media, design"
+3902,Scenförman,"Kultur, media, design"
+3903,Scentekniker,"Kultur, media, design"
+3908,Filmpassare,"Kultur, media, design"
+3909,Produktionssekreterare,"Kultur, media, design"
+3910,Programsekreterare,"Kultur, media, design"
+3911,Kostymassistent,"Kultur, media, design"
+3912,Kostymör,"Kultur, media, design"
+3916,Jockey,Pedagogiskt arbete
+3917,Travkusk,Pedagogiskt arbete
+3918,Tävlingsryttare,Pedagogik
+3919,Webbdesigner,"Kultur, media, design"
+3924,Glasblåsare,Hantverk
+3926,Glasslipare,Hantverk
+3927,Glasverksarbetare,Hantverksyrken
+3929,"Hyttmästare/Produktionsledare, glasbruk",Hantverk
+3949,Ortopedskomakare,Hantverk
+3951,Ortopedskotekniker,Hantverksyrken
+3954,Glasarbetare,Industriell tillverkning
+3955,Glashärdare,Industriell tillverkning
+3956,Glasmaskinskötare,Industriell tillverkning
+3960,Glasögonslipare,Industriell tillverkning
+3963,"Maskinskötare, glas",Industriell tillverkning
+3964,"Smältare, glas",Industriell tillverkning
+3965,"Värmare, glas",Industriell tillverkning
+3967,"Maskinskötare, tegelbruk",Industriell tillverkning
+3976,"Brännare, glas, keramik",Industriell tillverkning
+3979,"Massaberedare, keramik, tegel",Industriell tillverkning
+3980,Mängberedare,Industriell tillverkning
+3981,Slipmaterialarbetare,Industriell tillverkning
+3983,Slipverktygsarbetare,Industriell tillverkning
+3984,Slipverktygsoperatör,Industriell tillverkning
+3985,Slipverktygstillverkare,Industriell tillverkning
+3990,Försäkringsjurist,"Administration, ekonomi, juridik"
+3994,Kommunjurist,"Administration, ekonomi, juridik"
+3995,Landstingsjurist,"Administration, ekonomi, juridik"
+3997,Stadsjurist,"Administration, ekonomi, juridik"
+4000,Stadssekreterare,"Administration, ekonomi, juridik"
+4002,Patentjurist,"Administration, ekonomi, juridik"
+4003,Upphovsrättsjurist,"Administration, ekonomi, juridik"
+4004,Affärsjurist,"Administration, ekonomi, juridik"
+4005,Fastighetsjurist,"Administration, ekonomi, juridik"
+4006,Företagsjurist,"Administration, ekonomi, juridik"
+4017,"Gravör, metall",Hantverk
+4018,"Maskingravör, metall",Hantverk
+4019,Skyltgravör,Hantverk
+4020,Skylttillverkare,Hantverk
+4027,Inspelningstekniker,"Kultur, media, design"
+4028,Musiktekniker,"Kultur, media, design"
+4029,Studiotekniker,"Kultur, media, design"
+4031,Belysningsmästare,"Kultur, media, design"
+4032,"Elektriker, film/TV","Kultur, media, design"
+4033,Kulturgeograf,"Administration, ekonomi, juridik"
+4034,Naturgeograf,"Administration, ekonomi, juridik"
+4037,Etnolog,"Administration, ekonomi, juridik"
+4039,Grafisk formgivare,"Kultur, media, design"
+4040,Layoutchef,"Kultur, media, design"
+4041,Layoutare,"Kultur, media, design"
+4043,Reklamdesigner,"Kultur, media, design"
+4047,"Båtman, Sjöfartsverket","Transport, distribution, lager"
+4048,Endestyrman,"Transport, distribution, lager"
+4061,Överstyrman,"Transport, distribution, lager"
+4063,"Dekorationsmålare, porslin",Hantverk
+4066,Folierare,Hantverk
+4068,"Glaserare, keramik",Hantverk
+4076,Skorstensfejartekniker,Sanering och renhållning
+4079,Asbestsanerare,Sanering och renhållning
+4080,Brandskadesanerare,Sanering och renhållning
+4081,Klottersanerare,Sanering och renhållning
+4082,Oljesanerare,Sanering och renhållning
+4084,Ventilationssanerare,Sanering och renhållning
+4086,Båtsman/Bås,"Transport, distribution, lager"
+4088,Jungman,"Transport, distribution, lager"
+4089,Lättmatros,"Transport, distribution, lager"
+4095,Fartygsreparatör,"Installation, drift, underhåll"
+4098,"Motorelev, fartyg","Installation, drift, underhåll"
+4107,Plåtriktare,Industriell tillverkning
+4110,Rörbockare,Industriell tillverkning
+4111,Rörriktare,Industriell tillverkning
+4113,Spikmaskinskötare,Industriell tillverkning
+4115,"Strängpressare, metall",Industriell tillverkning
+4117,Auktionsbiträde,"Installation, drift, underhåll"
+4126,Biografvaktmästare,"Installation, drift, underhåll"
+4129,Dörrvakt,Säkerhet och bevakning
+4131,Expeditionsvakt,Säkerhet och bevakning
+4133,Hotellvaktmästare/Piccolo,"Installation, drift, underhåll"
+4134,Konferenstekniker,"Kultur, media, design"
+4136,Kontorsvaktmästare,"Installation, drift, underhåll"
+4143,Betongstationskötare,Industriell tillverkning
+4146,"Processoperatör, betong",Industriell tillverkning
+4147,Asfaltarbetare,Industriell tillverkning
+4149,Asfaltmaskinist,Industriell tillverkning
+4150,"Processoperatör, asfalt",Industriell tillverkning
+4154,"Armerare, betongvaruindustri",Industriell tillverkning
+4155,"Avsynare, betongvaror",Industriell tillverkning
+4156,Formsättare,Industriell tillverkning
+4158,"Gjutare, betongvaruindustri",Industriell tillverkning
+4159,Lättbetongarbetare,Industriell tillverkning
+4161,"Formare, gipsplattor",Industriell tillverkning
+4163,"Maskinoperatör, gipsplattor",Industriell tillverkning
+4167,Stenslipare,Industriell tillverkning
+4168,Stensvarvare,Industriell tillverkning
+4169,Stensågare,Industriell tillverkning
+4171,Butiksinspektör,Säkerhet och bevakning
+4175,Restauranginspektör,"Administration, ekonomi, juridik"
+4177,Vägvakt,Säkerhet och bevakning
+4179,Byggnadsingenjör,Bygg och anläggning
+4180,Byggnadskonsult,Bygg och anläggning
+4185,"Arbetsledare, husbyggnad",Bygg och anläggning
+4205,"Arbetsledare, anläggning",Bygg och anläggning
+4210,Trafikingenjör,Bygg och anläggning
+4214,Gruvmätare,Yrken med teknisk inriktning
+4216,Markingenjör,Bygg och anläggning
+4218,"Mätningstekniker, bygg",Tekniskt arbete
+4221,"Anläggningsingenjör, elkraft",Tekniskt arbete
+4222,"Beräkningsingenjör, elkraft",Yrken med teknisk inriktning
+4223,Elkonstruktör,Yrken med teknisk inriktning
+4225,"Provningsingenjör, elkraft",Yrken med teknisk inriktning
+4226,"Ritare, elkraft",Tekniskt arbete
+4227,"Arbetsledare, elkraft","Installation, drift, underhåll"
+4228,"Arbetsledare, tillverkning elkrafttekniska prod.",Industriell tillverkning
+4229,"Driftingenjör, elkraft",Yrken med teknisk inriktning
+4230,Elkrafttekniker,Yrken med teknisk inriktning
+4231,Eltekniker,Yrken med teknisk inriktning
+4233,Installationsingenjör,Yrken med teknisk inriktning
+4236,Nätplanerare,Yrken med teknisk inriktning
+4237,"Planeringsingenjör, elkraft",Yrken med teknisk inriktning
+4241,"Serviceingenjör, elkraft",Yrken med teknisk inriktning
+4242,"Servicetekniker, elkraft","Installation, drift, underhåll"
+4243,"Besiktningsingenjör, elkraft",Yrken med teknisk inriktning
+4246,"Kvalitetsingenjör/-tekniker, elkraft",Yrken med teknisk inriktning
+4248,"Ritare, elektronik",Yrken med teknisk inriktning
+4249,"Arbetsledare, tillverkning elektroniska prod.",Industriell tillverkning
+4251,"Planeringsingenjör, elektronik",Yrken med teknisk inriktning
+4256,"Kontrolltekniker, elektronik",Yrken med teknisk inriktning
+4257,"Kvalitetsingenjör/-tekniker, elektronik",Yrken med teknisk inriktning
+4259,"Servicetekniker, elektronik","Installation, drift, underhåll"
+4262,"Ritare, maskin",Yrken med teknisk inriktning
+4263,"Arbetsledare, maskintillv.-verkstadsprodukter",Industriell tillverkning
+4264,"Driftingenjör, reningsverk",Yrken med teknisk inriktning
+4265,"Driftingenjör, vattenverk",Yrken med teknisk inriktning
+4266,"Driftingenjör, värmeverk",Yrken med teknisk inriktning
+4269,"Planeringsingenjör, maskin",Yrken med teknisk inriktning
+4273,Verkstadsingenjör,Yrken med teknisk inriktning
+4276,"Kvalitetsingenjör/-tekniker, maskin",Yrken med teknisk inriktning
+4278,"Servicetekniker, maskin","Installation, drift, underhåll"
+4282,"Arbetsledare, tillverkning kemiska produkter",Industriell tillverkning
+4285,"Planeringsingenjör, kemiteknik",Yrken med teknisk inriktning
+4286,"Planeringstekniker, kemiteknik",Yrken med teknisk inriktning
+4291,"Kontrolltekniker, kemiteknik",Tekniskt arbete
+4292,"Kvalitetsingenjör/-tekniker, kemiteknik",Yrken med teknisk inriktning
+4294,Kemiingenjör,Yrken med teknisk inriktning
+4296,"Arbetsledare, gruvbrytning-metallproduktion",Bygg och anläggning
+4298,"Planeringstekniker, metallurgi",Yrken med teknisk inriktning
+4301,"Serviceingenjör, metallurgi",Yrken med teknisk inriktning
+4305,"Kvalitetsingenjör/-tekniker, metallurgi",Yrken med teknisk inriktning
+4308,"Ritare, textil, trä, glas, förpackning",Yrken med teknisk inriktning
+4309,"Arbetsledare, tillverkning textil-träprod.",Industriell tillverkning
+4311,"Planeringsingenjör, textil, trä, glas, förpackn.",Tekniskt arbete
+4312,"Planeringstekniker, textil, glas, trä, förpackn.",Tekniskt arbete
+4317,"Kontrolltekniker, textil, trä, glas, förpackn.",Yrken med teknisk inriktning
+4318,"Kvalitetsingenjör, textil, trä, glas, förpackn.",Yrken med teknisk inriktning
+4323,Livsmedelsingenjör,Yrken med teknisk inriktning
+4330,Vapentekniker,Hantverk
+4332,Budbilsförare,"Transport, distribution, lager"
+4339,Limousineförare,"Transport, distribution, lager"
+4344,Pälssömmerska,Hantverk
+4348,Biltapetserare,Hantverk
+4351,Bandsågare,Industriell tillverkning
+4352,"Borrare, trä",Industriell tillverkning
+4353,Fanerare,Industriell tillverkning
+4356,"Fräsare, trä",Industriell tillverkning
+4359,"Hyvlare, trä",Industriell tillverkning
+4360,"Kontursågare, snickeri",Industriell tillverkning
+4361,"Limmare, snickeri",Industriell tillverkning
+4362,Listarbetare,Hantverksyrken
+4363,Listmakare,Hantverksyrken
+4364,"Maskinsnickare/Operatör, snickeri, inredning",Industriell tillverkning
+4366,"Maskinoperatör, ytbehandling, trä",Industriell tillverkning
+4369,"Planhyvlare, trä",Industriell tillverkning
+4371,"Slipare, snickeri",Industriell tillverkning
+4372,Snickerimaskinskötare,Industriell tillverkning
+4378,Träsvarvare,Industriell tillverkning
+4380,Verkstadssnickare,Industriell tillverkning
+4384,Maskinskärare,Industriell tillverkning
+4386,Direktris/Garment technician/Mönsterkonstruktör,Hantverk
+4387,"Mönsterritare, tyger",Hantverk
+4392,"Avsynare, pappersprodukter",Industriell tillverkning
+4393,Blöjmaskinskötare,Industriell tillverkning
+4395,Kartongmaskinskötare,Industriell tillverkning
+4396,Kuvertmaskinskötare,Industriell tillverkning
+4398,Påsmaskinskötare,Industriell tillverkning
+4399,Säckmaskinskötare,Industriell tillverkning
+4400,Wellpappmaskinförare,Industriell tillverkning
+4406,Keramiker,Hantverk
+4412,Konstsmed,"Kultur, media, design"
+4421,Advokatfiskal,"Administration, ekonomi, juridik"
+4423,IT-jurist,"Administration, ekonomi, juridik"
+4424,Juridisk ombudsman,"Administration, ekonomi, juridik"
+4431,Förbundsjurist,"Administration, ekonomi, juridik"
+4436,Sandwichman,"Installation, drift, underhåll"
+4446,Inspelningsledare,"Kultur, media, design"
+4448,Teaterinspicient,"Kultur, media, design"
+4454,Arkivchef,Chefer och verksamhetsledare
+4459,Museichef/Museidirektör,Chefer och verksamhetsledare
+4462,Ambassadråd,Chefer och verksamhetsledare
+4463,Ambassadsekreterare,"Administration, ekonomi, juridik"
+4465,Arbetsmarknadsråd,Chefer och verksamhetsledare
+4466,Attaché,"Administration, ekonomi, juridik"
+4467,Byggnadsråd,"Administration, ekonomi, juridik"
+4468,Byråchef,Chefer och verksamhetsledare
+4470,"Expeditionschef, departement",Chefer och verksamhetsledare
+4473,"Förhandlingschef, statlig",Chefer och verksamhetsledare
+4475,Kriminalvårdsdirektör,Chefer och verksamhetsledare
+4477,Lantmäteridirektör,Chefer och verksamhetsledare
+4480,Länsarkitekt,Chefer och verksamhetsledare
+4483,Länsskattechef,Chefer och verksamhetsledare
+4484,Medicinalråd,Chefer och verksamhetsledare
+4486,Polisintendent,Chefer och verksamhetsledare
+4487,Polismästare,Chefer och verksamhetsledare
+4489,Skattedirektör,Chefer och verksamhetsledare
+4491,Vägdirektör,Chefer och verksamhetsledare
+4495,Husdjursrådgivare/Husdjurskonsulent,Naturbruk
+4497,Jordbruksforskare,Naturbruk
+4499,Jordbruksrådgivare/Jordbrukskonsulent,Naturbruk
+4501,Landsbygdsutvecklare,Naturbruk
+4503,Lantbruksrådgivare/Lantbrukskonsulent,Naturbruk
+4504,Maskinrådgivare/Maskinkonsulent,Naturbruk
+4507,Fruktodlingsrådgivare/Fruktodlingskonsulent,Naturbruk
+4509,Trädgårdsforskare,Naturbruk
+4511,Trädgårdsrådgivare/Trädgårdskonsulent,Naturbruk
+4513,Växtodlingsrådgivare/Växtodlingskonsulent,Naturbruk
+4514,Växtskyddsspecialist,Naturbruk
+4517,Skogsbruksforskare,Naturbruk
+4521,Skogskonsulent/Skogsvårdskonsulent,Naturbruk
+4533,Fiskeriinspektör,"Administration, ekonomi, juridik"
+4534,Fiskeriintendent,Naturbruk
+4536,Bärodlare,Naturbruk
+4537,Fruktodlare,Naturbruk
+4538,Grönsaksodlare,Naturbruk
+4548,Blomsterodlare,Naturbruk
+4554,Trädgårdsförman,Naturbruk
+4563,"Arbetsledare,trädgård/Trädgårdsanläggningsförman",Naturbruk
+4565,Kyrkogårdsförman,Naturbruk
+4566,Parkförman,Naturbruk
+4568,"Trädgårdsmästare, anläggning",Naturbruk
+4570,Golfbanearbetare,Naturbruk
+4571,Greenkeeper,Naturbruk
+4572,Griftegårdsarbetare/Kyrkogårdsarbetare,Naturbruk
+4598,Stallchef/Stallförman,Naturbruk
+4619,Hunddressör,Naturbruk
+4621,Hundtrimmare,Naturbruk
+4625,"Arrendator, blandad drift",Naturbruk
+4640,"Arbetsledare, skogsbruk",Naturbruk
+4642,"Kontrollmätare, virke",Naturbruk
+4650,Sporthallsvaktmästare,"Installation, drift, underhåll"
+4652,Annonsgrafiker,Industriell tillverkning
+4653,Bild- och reprografiker,Industriell tillverkning
+4655,"Blysättare, tryckeri",Industriell tillverkning
+4656,Desktopoperatör,Industriell tillverkning
+4659,Klichémontör,Industriell tillverkning
+4662,"Filmmontör, tryckeri",Industriell tillverkning
+4665,Originalmontör,"Kultur, media, design"
+4673,Retuschör,Industriell tillverkning
+4693,"Maskingravör, tryckmedier",Industriell tillverkning
+4700,Bokbindare,Industriell tillverkning
+4704,"Pappersskärare, bokbinderi",Industriell tillverkning
+4707,Skogsingenjör,Naturbruk
+4708,Skogsbruksrådgivare,Naturbruk
+4713,Administrativ utvecklare,"Administration, ekonomi, juridik"
+4720,"Civilingenjör, organisationsutveckling","Administration, ekonomi, juridik"
+4721,Ekonomikonsult,"Administration, ekonomi, juridik"
+4722,Företagskonsulent,"Administration, ekonomi, juridik"
+4723,Företagskonsult,"Administration, ekonomi, juridik"
+4726,Kvalitetschef,Chefer och verksamhetsledare
+4728,Kvalitetskoordinator,"Administration, ekonomi, juridik"
+4729,Kvalitetsrevisor,"Administration, ekonomi, juridik"
+4730,Kvalitetssamordnare,"Administration, ekonomi, juridik"
+4731,Organisationskonsult,"Administration, ekonomi, juridik"
+4732,Verksamhetskonsult,"Administration, ekonomi, juridik"
+4733,Flyginstruktör/Flyglärare,"Transport, distribution, lager"
+4736,Energirådgivare,Säkerhet och bevakning
+4742,Bakteriolog,Naturvetenskap
+4743,Botaniker,Naturvetenskapligt arbete
+4744,Ekolog,Naturvetenskap
+4745,Entomolog,Naturvetenskap
+4746,Fiskeribiolog,Naturvetenskap
+4747,"Fysiolog, allmän",Naturvetenskap
+4748,Genetiker,Naturvetenskap
+4749,Hydrobiolog,Naturvetenskap
+4750,Immunolog,Naturvetenskapligt arbete
+4752,Limnolog,Naturvetenskap
+4753,Marinbiolog,Naturvetenskapligt arbete
+4754,Mikrobiolog,Naturvetenskap
+4755,Molekylärbiolog,Naturvetenskap
+4756,Mykolog,Naturvetenskap
+4758,Virolog,Naturvetenskap
+4759,Zoolog,Naturvetenskapligt arbete
+4760,Ärftlighetsforskare,Naturvetenskap
+4769,Jaktkonsulent/Viltkonsulent,Naturbruk
+4770,Jaktvårdskonsulent/Jaktvårdsrådgivare,Naturbruk
+4773,Länsjaktvårdskonsulent,Naturbruk
+4775,Viltmästare,Naturbruk
+4781,"Serviceelektriker, installation","Installation, drift, underhåll"
+4790,Fotograf,"Kultur, media, design"
+4791,Fotografassistent,"Kultur, media, design"
+4806,Bildproducent,"Kultur, media, design"
+4808,"Kameraman, TV","Kultur, media, design"
+4813,Filmklippare,"Kultur, media, design"
+4814,TV-redigerare,"Kultur, media, design"
+4815,Videoredigerare,"Kultur, media, design"
+4816,Reklamassistent,"Försäljning, inköp, marknadsföring"
+4823,Flexotryckare,Industriell tillverkning
+4824,"Färgblandare, tryckeri",Industriell tillverkning
+4827,"Laminerare, tryckeri",Industriell tillverkning
+4829,"Maskinoperatör, tryckeri",Industriell tillverkning
+4830,Offsettryckare,Industriell tillverkning
+4831,Pressbiträde,Industriell tillverkning
+4833,Rulloffsettryckare,Industriell tillverkning
+4834,"Systemoperatör, tryckeri",Industriell tillverkning
+4835,Tapettryckare,Industriell tillverkning
+4844,Budgetplanerare,"Administration, ekonomi, juridik"
+4845,Budgetsekreterare,"Administration, ekonomi, juridik"
+4848,Förbundskassör,"Administration, ekonomi, juridik"
+4851,Koncerncontroller,"Administration, ekonomi, juridik"
+4856,Konstnärsmodell,"Försäljning, inköp, marknadsföring"
+4858,Handlingskoordinator,Transport
+4863,"Förman, snickeri",Hantverk
+4865,Karosserisnickare,Hantverksyrken
+4866,Möbelrenoverare/Möbelrestauratör,"Kultur, media, design"
+4868,Reparationssnickare,Hantverksyrken
+4869,Träbildhuggare,Hantverk
+4875,Modellbyggare,Hantverk
+4877,"Polerare, trä",Hantverk
+4878,Konstinramare/Rammakare,Hantverksyrken
+4879,"Ytbehandlare/Sprutlackerare, manuell, trä",Hantverk
+4880,Affärsområdeschef,Chefer och verksamhetsledare
+4881,Bankdirektör,Chefer och verksamhetsledare
+4883,Flygplatschef,Chefer och verksamhetsledare
+4884,Hamnchef,Chefer och verksamhetsledare
+4886,Varuhuschef,Chefer och verksamhetsledare
+4887,Verkställande direktör,Chefer och verksamhetsledare
+4888,"Assistent, bostadsförmedling","Administration, ekonomi, juridik"
+4890,Garantihandläggare,"Försäljning, inköp, marknadsföring"
+4891,Reklamationshandläggare,"Försäljning, inköp, marknadsföring"
+4892,Personaldirektör,Chefer och verksamhetsledare
+4894,Personalintendent,Chefer och verksamhetsledare
+4896,Abonnemangskontorist,"Försäljning, inköp, marknadsföring"
+4898,Annonsassistent,"Försäljning, inköp, marknadsföring"
+4900,Annonsmottagare,"Försäljning, inköp, marknadsföring"
+4901,Annonssekreterare,"Försäljning, inköp, marknadsföring"
+4903,Beställningskontorist,"Försäljning, inköp, marknadsföring"
+4906,Försäljningsassistent,"Försäljning, inköp, marknadsföring"
+4907,Försäljningssekreterare,"Försäljning, inköp, marknadsföring"
+4909,Inköpsassistent,"Försäljning, inköp, marknadsföring"
+4910,Inköpskontorist,"Försäljning, inköp, marknadsföring"
+4911,Inköpssekreterare,"Försäljning, inköp, marknadsföring"
+4918,Säljassistent,"Försäljning, inköp, marknadsföring"
+4919,Säljsekreterare,"Försäljning, inköp, marknadsföring"
+4924,Ateljéchef,Chefer och verksamhetsledare
+4925,"Avdelningschef, butik","Försäljning, inköp, marknadsföring"
+4927,Butiksansvarig,"Försäljning, inköp, marknadsföring"
+4929,Campingplatsföreståndare,"Hotell, restaurang, storhushåll"
+4931,"Föreståndare, stugby","Hotell, restaurang, storhushåll"
+4980,"Trafikplanerare, transportföretag","Transport, distribution, lager"
+4982,"Planerare, flygbolag","Transport, distribution, lager"
+4983,"Rampförman, flygplats","Transport, distribution, lager"
+4993,Lastningsförman/Load master,"Transport, distribution, lager"
+4994,Rampagent,"Transport, distribution, lager"
+4997,Stuveriförman,"Transport, distribution, lager"
+5000,Trafikförman,"Transport, distribution, lager"
+5003,"Trafikledare, vägtrafik","Transport, distribution, lager"
+5016,"Produktionsledare: kultur, media, film","Kultur, media, design"
+5021,Förrådschef,"Transport, distribution, lager"
+5027,Leveranschef,Chefer och verksamhetsledare
+5033,Banområdeschef,Chefer och verksamhetsledare
+5037,Hamnkapten,Chefer och verksamhetsledare
+5038,"Produktområdeschef, järnväg",Chefer och verksamhetsledare
+5040,"Stationschef, flyg",Chefer och verksamhetsledare
+5042,Transportchef,Chefer och verksamhetsledare
+5044,Biodlare/Biskötare,Naturbruk
+5046,Smådjursskötare,Naturbruk
+5047,Parkchef,Chefer och verksamhetsledare
+5048,"Regionchef, skogsbruk",Chefer och verksamhetsledare
+5049,Stadsträdgårdsmästare,Chefer och verksamhetsledare
+5055,"Platschef, bygg",Chefer och verksamhetsledare
+5056,Apoteksassistent,"Försäljning, inköp, marknadsföring"
+5058,Tandvårdsbiträde,Hälso- och sjukvård
+5059,Obduktionsbiträde,Hälso- och sjukvård
+5063,Bokförläggare,Chefer och verksamhetsledare
+5065,Redaktionschef,Chefer och verksamhetsledare
+5066,Fastighetsdirektör,Chefer och verksamhetsledare
+5069,Budgetchef,Chefer och verksamhetsledare
+5071,Ekonomidirektör/Finanschef,Chefer och verksamhetsledare
+5072,Ekonomiledare,Chefer och verksamhetsledare
+5075,Näringslivschef,Chefer och verksamhetsledare
+5077,Planeringschef,Chefer och verksamhetsledare
+5078,Redovisningschef,Chefer och verksamhetsledare
+5079,Utredningschef,Chefer och verksamhetsledare
+5090,Marknadschef,Chefer och verksamhetsledare
+5094,"Regionchef, försäkring",Chefer och verksamhetsledare
+5095,"Regionchef, butik",Chefer och verksamhetsledare
+5097,"Driftchef, lantbruk",Naturbruk
+5098,"Driftledare, lantbruk",Naturbruk
+5102,Lantbruksförvaltare,Chefer och verksamhetsledare
+5109,Resebyråchef,Chefer och verksamhetsledare
+5111,Importchef,Chefer och verksamhetsledare
+5113,Elverkschef,Chefer och verksamhetsledare
+5114,Vattenverkschef,Chefer och verksamhetsledare
+5115,Verkstadschef,Chefer och verksamhetsledare
+5116,Distributionschef,Chefer och verksamhetsledare
+5118,Logistikchef,Chefer och verksamhetsledare
+5119,Speditionschef,Chefer och verksamhetsledare
+5120,Informationschef/Kommunikationschef,Chefer och verksamhetsledare
+5121,PR-chef,Chefer och verksamhetsledare
+5122,Presschef,Chefer och verksamhetsledare
+5123,Reklamchef,Chefer och verksamhetsledare
+5124,Plantskolechef,Naturbruk
+5127,Arbetsförmedlingschef,Chefer och verksamhetsledare
+5129,"Platschef/Områdeschef, försäkringskassa",Chefer och verksamhetsledare
+5131,Turistbyråchef,Chefer och verksamhetsledare
+5142,Gjutgodsrensare,Industriell tillverkning
+5147,"Konverteringsarbetare, papper",Industriell tillverkning
+5155,"Uppslagare, gjuteri",Industriell tillverkning
+5165,Akademisekreterare,"Administration, ekonomi, juridik"
+5168,Kanslijurist,"Administration, ekonomi, juridik"
+5172,Organisationsjurist,"Administration, ekonomi, juridik"
+5177,Eurytmist,Pedagogik
+5182,Mimpedagog,Pedagogiskt arbete
+5184,Teckenspråkslärare,Pedagogiskt arbete
+5193,Paketläggare,Industriell tillverkning
+5200,Virkesimpregnerare,Industriell tillverkning
+5208,AV-tekniker,"Kultur, media, design"
+5209,Filmtekniker,"Kultur, media, design"
+5211,Teatertekniker,"Kultur, media, design"
+5212,Turnétekniker,"Kultur, media, design"
+5214,Videotekniker/VB-tekniker,"Kultur, media, design"
+5222,"Boendechef, kommun",Chefer och verksamhetsledare
+5226,Fritidschef,Chefer och verksamhetsledare
+5228,"Förvaltningschef, kommun",Chefer och verksamhetsledare
+5229,Gatuchef,Chefer och verksamhetsledare
+5231,Kulturchef,Chefer och verksamhetsledare
+5232,Omsorgschef,Chefer och verksamhetsledare
+5233,Räddningschef,Chefer och verksamhetsledare
+5234,Socialchef,Chefer och verksamhetsledare
+5235,Socialdirektör,Chefer och verksamhetsledare
+5236,Stadsbyggnadschef,Chefer och verksamhetsledare
+5237,Stadsbyggnadsdirektör,Chefer och verksamhetsledare
+5238,"Teknisk chef, kommun",Chefer och verksamhetsledare
+5239,"Teknisk direktör, kommun",Chefer och verksamhetsledare
+5240,Turistchef,Chefer och verksamhetsledare
+5241,Turistintendent,"Administration, ekonomi, juridik"
+5244,Trafikskolechef,Chefer och verksamhetsledare
+5245,Utbildningschef,Chefer och verksamhetsledare
+5253,Parkförvaltare,Naturbruk
+5258,Packare,Industriell tillverkning
+5263,Varumärkare,Industriell tillverkning
+5265,Emballerare,Industriell tillverkning
+5267,Falsare,Industriell tillverkning
+5270,Packmästare,Industriell tillverkning
+5277,Flygplanslastare,"Transport, distribution, lager"
+5278,Flyttkarl/Stadsbud,"Transport, distribution, lager"
+5280,Hamnarbetare/Stuveriarbetare,"Transport, distribution, lager"
+5284,Depåman/Depåtekniker,"Transport, distribution, lager"
+5286,Balpressare,Industriell tillverkning
+5290,Penselmakare,Industriell tillverkning
+5302,Valutaförsäljare,"Försäljning, inköp, marknadsföring"
+5305,"Maskinoperatör, mekanisk verkstad",Industriell tillverkning
+5306,"Servicetekniker, kontorsmaskiner","Installation, drift, underhåll"
+5313,Bebyggelseantikvarie,"Kultur, media, design"
+5314,Resesäljare/Reseförsäljare/Resekonsulent,"Försäljning, inköp, marknadsföring"
+5316,Fordonslackerare,Industriell tillverkning
+5317,Fondförvaltare/Portföljförvaltare,"Administration, ekonomi, juridik"
+5321,Informationsmäklare,"Kultur, media, design"
+5324,"Projektledare, reklam","Försäljning, inköp, marknadsföring"
+5332,Värdetransportör,Säkerhet och bevakning
+5354,Gaspåfyllare,Industriell tillverkning
+5357,"Butikssäljare, fackhandel","Försäljning, inköp, marknadsföring"
+5359,"Kock, fartyg","Hotell, restaurang, storhushåll"
+5365,"Elingenjör, fartyg/Fartygseltekniker",Transport
+5368,Befälhavare,"Transport, distribution, lager"
+5369,2:e Styrman,"Transport, distribution, lager"
+5370,1:e Fartygsingenjör/1:e Maskinist,"Transport, distribution, lager"
+5371,2:e Fartygsingenjör/2:e Maskinist,"Transport, distribution, lager"
+5372,"Teknisk chef/Maskinchef, fartyg","Transport, distribution, lager"
+5373,Administrativ chef,Chefer och verksamhetsledare
+5375,Besöksbokare/Kundbokare,"Försäljning, inköp, marknadsföring"
+5377,Telefonintervjuare,"Försäljning, inköp, marknadsföring"
+5388,"Projektledare, IT",Data/IT
+5393,SOS-operatör,Säkerhet och bevakning
+5397,GIS-ingenjör,Yrken med teknisk inriktning
+5398,IT-revisor,"Administration, ekonomi, juridik"
+5399,Biträdande jurist,"Administration, ekonomi, juridik"
+5404,Rekryterare/Rekryteringskonsult,"Administration, ekonomi, juridik"
+5408,"Ledande montör, el","Installation, drift, underhåll"
+5416,"Resemontör, maskin","Installation, drift, underhåll"
+5418,Paketbilsförare,"Transport, distribution, lager"
+5419,"Förrådsarbetare, bygg",Bygg och anläggning
+5422,Systemtestare,Data/IT
+5423,Bryggmästare,Industriell tillverkning
+5425,"CIO, Chief Information Officer/IT-chef",Chefer och verksamhetsledare
+5428,PC-koordinator,Data/IT
+5431,"Drifttekniker, data",Data/IT
+5432,IT-strateg,Data/IT
+5434,"Driftchef, data",Chefer och verksamhetsledare
+5439,Nagelterapeut/Nagelteknolog,Kropps- och skönhetsvård
+5442,"Livsmedelsarbetare, mejeri",Industriell tillverkning
+5445,Arkitekt,Yrken med teknisk inriktning
+5447,Landskapsarkitekt,Yrken med teknisk inriktning
+5449,Inredningsarkitekt,Yrken med teknisk inriktning
+5455,"Konstruktör, el-tele",Yrken med teknisk inriktning
+5457,"Kvalitetsingenjör, el-tele",Yrken med teknisk inriktning
+5469,Patentingenjör/Patentkonsult,Yrken med teknisk inriktning
+5470,Yrkeshygieniker,Säkerhet och bevakning
+5471,Logistiker,Yrken med teknisk inriktning
+5472,Lantmätare/Förrättningslantmätare,"Administration, ekonomi, juridik"
+5473,Metallurg,Yrken med teknisk inriktning
+5474,"Produktionsingenjör, gjuteri",Yrken med teknisk inriktning
+5475,Geotekniker,Yrken med teknisk inriktning
+5477,Geodet,Yrken med teknisk inriktning
+5478,Ekonomiföreståndare,"Hotell, restaurang, storhushåll"
+5479,Skolmåltidsföreståndare,"Hotell, restaurang, storhushåll"
+5480,Internatföreståndare,"Hotell, restaurang, storhushåll"
+5483,Specialkock,"Hotell, restaurang, storhushåll"
+5484,Kocksteward,"Hotell, restaurang, storhushåll"
+5485,Kallskänka,"Hotell, restaurang, storhushåll"
+5486,Hovmästare,"Hotell, restaurang, storhushåll"
+5487,Servitör/Servitris,"Hotell, restaurang, storhushåll"
+5488,Bartender,"Hotell, restaurang, storhushåll"
+5489,"Mässman, fartyg","Hotell, restaurang, storhushåll"
+5490,"Servitör/Servitris, kafé och konditori","Hotell, restaurang, storhushåll"
+5491,Frisör,Kropps- och skönhetsvård
+5493,Maskör/Sminkör,Kropps- och skönhetsvård
+5494,Hudterapeut,Kropps- och skönhetsvård
+5496,Badmästare,Säkerhet och bevakning
+5497,Begravningsentreprenör,Yrken med social inriktning
+5498,Krematoriemästare/Föreståndare,Yrken med social inriktning
+5499,Betjänt,Socialt arbete
+5500,Slaktare,Industriell tillverkning
+5501,Styckare,Industriell tillverkning
+5502,Charkuterist,Industriell tillverkning
+5504,Bagare/Konditor,Hantverk
+5505,Pizzabagare,"Hotell, restaurang, storhushåll"
+5506,"Driftmaskinist, värmeverk","Installation, drift, underhåll"
+5507,"Underhållstekniker, vattenrening","Installation, drift, underhåll"
+5508,Fordonsmontör,Industriell tillverkning
+5510,"Montör, gummi- och plastprodukter",Industriell tillverkning
+5511,"Montör, träprodukter",Industriell tillverkning
+5512,"Montör, el- och teleutrustning",Industriell tillverkning
+5513,"Montör, papp- och textilprodukter",Industriell tillverkning
+5515,"Laboratorieingenjör, kemi",Yrken med teknisk inriktning
+5516,"Laboratorieingenjör, fysik",Tekniskt arbete
+5518,Kartingenjör,Yrken med teknisk inriktning
+5536,Köttklassificerare,Industriell tillverkning
+5537,"Kvalitetsbedömare, livsmedel",Industriell tillverkning
+5538,"Produktionschef, tillverkning",Chefer och verksamhetsledare
+5539,"Driftchef, energi",Chefer och verksamhetsledare
+5540,Hallföreståndare,Chefer och verksamhetsledare
+5541,Officer,Militära yrken
+5544,Restaurangchef,Chefer och verksamhetsledare
+5546,Personaladministratör/Personalassistent,"Administration, ekonomi, juridik"
+5547,Marknadsförare,"Försäljning, inköp, marknadsföring"
+5548,Marknadsanalytiker,"Försäljning, inköp, marknadsföring"
+5550,Lokförare/Förare av tåg,"Transport, distribution, lager"
+5551,Tunneltågförare,"Transport, distribution, lager"
+5555,Restaurangbiträde,"Hotell, restaurang, storhushåll"
+5556,Diskare,"Hotell, restaurang, storhushåll"
+5557,"Maskinförare, lantbruk/Traktorförare, lantbruk",Naturbruk
+5558,Skogsmaskinförare,Naturbruk
+5561,Bussförare/Busschaufför,"Transport, distribution, lager"
+5564,Ballongflygare,Transport
+5567,Brandingenjör,Säkerhet och bevakning
+5569,"Lots, fartyg",Transport
+5570,"Försäkringshandläggare, försäkringskassa","Administration, ekonomi, juridik"
+5571,"Handläggare, utredare, arbetslöshetskassa","Administration, ekonomi, juridik"
+5572,"Kundmottagare/Verkmästare, bilverkstad","Försäljning, inköp, marknadsföring"
+5574,Flygtekniker,Yrken med teknisk inriktning
+5577,Cykel- och mopedreparatör,"Installation, drift, underhåll"
+5578,Lastbilsmekaniker,"Installation, drift, underhåll"
+5579,Ergonom/Företagsgymnast,Säkerhet och bevakning
+5580,Bilinspektör,Säkerhet och bevakning
+5584,Flygmekaniker,"Installation, drift, underhåll"
+5585,Flygplanselektriker,"Installation, drift, underhåll"
+5586,Byggnadsinspektör,Säkerhet och bevakning
+5587,Städchef,Chefer och verksamhetsledare
+5588,"Processoperatör, pappersmassa",Industriell tillverkning
+5589,"Processoperatör, papper",Industriell tillverkning
+5590,"Maskinbefäl, fartyg","Transport, distribution, lager"
+5591,Fartygsinspektör,Säkerhet och bevakning
+5593,Reseledare,"Försäljning, inköp, marknadsföring"
+5594,Guide,"Försäljning, inköp, marknadsföring"
+5595,Receptionschef,"Hotell, restaurang, storhushåll"
+5596,Hotellreceptionist,"Hotell, restaurang, storhushåll"
+5597,"Receptionist, telefonist","Administration, ekonomi, juridik"
+5598,Turistbyråtjänsteman,"Försäljning, inköp, marknadsföring"
+5600,Sågverksoperatör,Industriell tillverkning
+5601,Trafikassistent,"Försäljning, inköp, marknadsföring"
+5602,Trafikinformatör,"Försäljning, inköp, marknadsföring"
+5605,"Ombordansvarig, tåg","Transport, distribution, lager"
+5607,Industrielektriker,"Installation, drift, underhåll"
+5608,Hissmontör,"Installation, drift, underhåll"
+5609,Fordonselektriker,"Installation, drift, underhåll"
+5614,Larminstallatör/Larmtekniker,"Installation, drift, underhåll"
+5616,Distributionselektriker,"Installation, drift, underhåll"
+5617,Ställverksmontör,"Installation, drift, underhåll"
+5618,Fartygselektriker,"Installation, drift, underhåll"
+5619,Maskinreparatör,"Installation, drift, underhåll"
+5620,Lokreparatör,"Installation, drift, underhåll"
+5621,Guldsmed,Hantverk
+5624,Växeltelefonist,"Administration, ekonomi, juridik"
+5625,Låssmed/Låstekniker,Hantverk
+5626,"Processoperatör, kemisk industri","Installation, drift, underhåll"
+5629,"Maskinoperatör, ytbehandling",Industriell tillverkning
+5633,Blåsinstrumentmakare,Hantverk
+5635,Pianotekniker,Hantverk
+5636,Orgelbyggare,Hantverk
+5640,Plastarbetare,Industriell tillverkning
+5643,Skofabriksarbetare,Industriell tillverkning
+5649,Däcksbyggare,Industriell tillverkning
+5652,Kvarnarbetare,Industriell tillverkning
+5660,Kolonnarbetare,Industriell tillverkning
+5661,Bryggeriarbetare,Industriell tillverkning
+5662,Mejeriarbetare,Industriell tillverkning
+5663,"Maskinoperatör, fotografiska produkter",Industriell tillverkning
+5664,Kustbevakningstjänsteman,Säkerhet och bevakning
+5665,Tulltjänsteman,Säkerhet och bevakning
+5666,Urmakare,Hantverk
+5668,Hjälpmedelstekniker,Hantverk
+5669,Finansekonom,"Administration, ekonomi, juridik"
+5670,Revisor,"Administration, ekonomi, juridik"
+5671,Spårvagnsförare,"Transport, distribution, lager"
+5672,Bokbussförare,"Transport, distribution, lager"
+5673,Bilbärgare,"Transport, distribution, lager"
+5675,Studievägledare,Pedagogik
+5677,Kopieringsmaskinskötare,Industriell tillverkning
+5684,Fönsterputsare,Sanering och renhållning
+5686,Skidliftskötare,Bygg och anläggning
+5687,Truckförare,"Transport, distribution, lager"
+5689,"Maskinförare, träfiberskivor",Industriell tillverkning
+5691,Skattehandläggare,"Administration, ekonomi, juridik"
+5692,Stengravör,Industriell tillverkning
+5694,Bergarbetare,Bygg och anläggning
+5698,Skräddare,Hantverk
+5699,Segelmakare,Hantverksyrken
+5701,Barnmorska,Hälso- och sjukvård
+5702,Meteorolog,Naturvetenskap
+5703,Statistiker,"Administration, ekonomi, juridik"
+5704,Optiker,Hälso- och sjukvård
+5707,Sjukvårdsbiträde,Hälso- och sjukvård
+5708,Ambulanssjukvårdare,Hälso- och sjukvård
+5709,Psykolog,Hälso- och sjukvård
+5710,Psykoterapeut,Hälso- och sjukvård
+5711,Behandlingsassistent/Socialpedagog,Yrken med social inriktning
+5713,Hemtjänstassistent,Hälso- och sjukvård
+5714,Lärare i förskola/Förskollärare,Pedagogik
+5715,Lärare i fritidshem/Fritidspedagog,Pedagogik
+5716,Barnskötare,Pedagogik
+5717,Dagbarnvårdare,Pedagogik
+5718,Elevassistent,Pedagogik
+5721,Logoped,Hälso- och sjukvård
+5722,Tandsköterska,Hälso- och sjukvård
+5723,Tandhygienist,Hälso- och sjukvård
+5724,Tandläkare,Hälso- och sjukvård
+5725,Fritidsledare,Yrken med social inriktning
+5726,Friskvårdskonsult,Yrken med social inriktning
+5727,Fysioterapeut/Sjukgymnast,Hälso- och sjukvård
+5728,Arbetsterapeut,Hälso- och sjukvård
+5732,Audionom,Hälso- och sjukvård
+5734,Biomedicinsk analytiker,Naturvetenskap
+5747,Naprapat,Hälso- och sjukvård
+5748,Kiropraktor,Hälso- och sjukvård
+5752,Fysiker,Naturvetenskap
+5753,Församlingspedagog,Yrken med social inriktning
+5754,Föreningskonsulent,"Administration, ekonomi, juridik"
+5757,Socialsekreterare,Yrken med social inriktning
+5758,"Akutsjuksköterska/Sjuksköterska, akutmottagning",Hälso- och sjukvård
+5759,Barnsjuksköterska,Hälso- och sjukvård
+5760,Distriktssköterska,Hälso- och sjukvård
+5761,Geolog,Naturvetenskap
+5762,Geofysiker,Naturvetenskap
+5764,Kemist,Naturvetenskap
+5766,Hydrolog,Naturvetenskap
+5767,Veterinär,Hälso- och sjukvård
+5768,Djursjukskötare,Hälso- och sjukvård
+5769,Dietist,Hälso- och sjukvård
+5774,Förbundssekreterare,"Administration, ekonomi, juridik"
+5775,Ombudsman,"Administration, ekonomi, juridik"
+5776,"Handläggare/Utredare, offentlig förvaltning","Administration, ekonomi, juridik"
+5777,Miljö- och hälsoskyddsinspektör,Naturvetenskap
+5778,Miljörevisor,Naturvetenskapligt arbete
+5780,"Sjuksköterska, medicin och kirurgi",Hälso- och sjukvård
+5781,Operationssjuksköterska,Hälso- och sjukvård
+5783,"Sjuksköterska, psykiatrisk vård",Hälso- och sjukvård
+5784,Röntgensjuksköterska,Hälso- och sjukvård
+5785,Nutritionist/Näringsfysiolog,Naturvetenskap
+5786,Laboratoriebiträde,Hälso- och sjukvård
+5787,Kurator,Yrken med social inriktning
+5788,Familjerådgivare/Familjeterapeut,Socialt arbete
+5789,Frivårdsinspektör,Socialt arbete
+5796,Handikappkonsulent,"Administration, ekonomi, juridik"
+5797,Vårdbiträde,Hälso- och sjukvård
+5798,Personlig assistent,Yrken med social inriktning
+5799,Hemvårdare,Hälso- och sjukvård
+5800,"Förvaltningsdirektör, statlig",Chefer och verksamhetsledare
+5801,Organisationschef,Chefer och verksamhetsledare
+5803,Forskningschef,Chefer och verksamhetsledare
+5804,"Boendeföreståndare, kommunal",Chefer och verksamhetsledare
+5805,Oceanograf,Naturvetenskap
+5807,"Socialkonsulent, Arbetsförmedlingen",Yrken med social inriktning
+5808,Diakon,Socialt arbete
+5809,Lärarassistent,Pedagogik
+5810,Betongarbetare,Bygg och anläggning
+5812,Inredningssnickare/Specialsnickare,Hantverk
+5814,Ställningsbyggare,Bygg och anläggning
+5815,Båtbyggare,Hantverk
+5816,Murare,Bygg och anläggning
+5817,VVS-montör,Bygg och anläggning
+5818,Industrirörmontör,Bygg och anläggning
+5819,Kylmontör/Kyltekniker,Bygg och anläggning
+5821,"Träarbetare, gruva",Bygg och anläggning
+5824,"Pastor, frikyrkoförsamling",Yrken med social inriktning
+5828,Rabbin,Socialt arbete
+5829,"Präst, annat trossamfund",Yrken med social inriktning
+5830,Brevbärare,"Transport, distribution, lager"
+5835,Industrilackerare,Industriell tillverkning
+5838,Blästrare,Sanering och renhållning
+5839,Speditionsassistent,Transport
+5840,Skolassistent,"Administration, ekonomi, juridik"
+5841,Kontorist,"Administration, ekonomi, juridik"
+5842,Lagerarbetare,"Transport, distribution, lager"
+5846,Croupier,"Hotell, restaurang, storhushåll"
+5850,Kaféföreståndare,"Försäljning, inköp, marknadsföring"
+5852,Bensinstationsbiträde/Servicebiträde,"Försäljning, inköp, marknadsföring"
+5854,Bilförsäljare,"Försäljning, inköp, marknadsföring"
+5857,Demonstratör,"Försäljning, inköp, marknadsföring"
+5858,Undertaksmontör,Bygg och anläggning
+5859,Tak- och tätskiktsmontör,Bygg och anläggning
+5861,Golvläggare,Bygg och anläggning
+5862,Betonghåltagare,Bygg och anläggning
+5863,Florist,"Försäljning, inköp, marknadsföring"
+5866,Uthyrare,"Försäljning, inköp, marknadsföring"
+5868,Stensättare,Bygg och anläggning
+5871,Väg-och anläggningsarbetare,Bygg och anläggning
+5873,Skördearbetare,Naturbruk
+5874,"Grovarbetare, bygg och anläggning",Bygg och anläggning
+5875,Torvarbetare,Bygg och anläggning
+5877,Fotomodell,"Försäljning, inköp, marknadsföring"
+5878,Glastekniker/Glasmästare,Hantverk
+5879,VVS-isolerare,Bygg och anläggning
+5882,Fiskodlare,Naturbruk
+5883,Fiskare,Naturbruk
+5885,Fastighetsskötare/Fastighetsarbetare,"Installation, drift, underhåll"
+5886,Skolvaktmästare,"Installation, drift, underhåll"
+5888,Pantlånare,"Administration, ekonomi, juridik"
+5889,Kronoinspektör,"Administration, ekonomi, juridik"
+5890,Delgivningsman,"Administration, ekonomi, juridik"
+5891,Inkassohandläggare,"Administration, ekonomi, juridik"
+5896,Databasadministratör,Data/IT
+5898,Arkivarie,"Kultur, media, design"
+5899,Bibliotekarie,"Kultur, media, design"
+5901,Biblioteksassistent,"Administration, ekonomi, juridik"
+5902,Arkivassistent,"Administration, ekonomi, juridik"
+5903,Dokumentalist,"Kultur, media, design"
+5904,Brandman,Säkerhet och bevakning
+5905,Brandbefäl/Räddningsledare/Insatsledare,Säkerhet och bevakning
+5906,Väktare,Säkerhet och bevakning
+5907,Parkeringsvakt,Säkerhet och bevakning
+5909,Slussvakt,Transport
+5911,Privatdetektiv,Säkerhet och bevakning
+5912,Nätverkstekniker,Data/IT
+5915,Inköpare,"Försäljning, inköp, marknadsföring"
+5916,Underwriter,"Administration, ekonomi, juridik"
+5918,"Kundtjänsteman, försäkring","Administration, ekonomi, juridik"
+5919,Skadereglerare,"Administration, ekonomi, juridik"
+5920,"Besiktningsman/Skadeinspektör, försäkring","Administration, ekonomi, juridik"
+5921,Riskbedömare,"Administration, ekonomi, juridik"
+5922,Fastighetsmäklare,"Försäljning, inköp, marknadsföring"
+5923,Fastighetsförvaltare,Yrken med teknisk inriktning
+5924,Reseproducent,"Försäljning, inköp, marknadsföring"
+5926,Värderingsman,"Administration, ekonomi, juridik"
+5927,Smed,Hantverk
+5928,Hovslagare,Naturbruk
+5929,Verktygsmakare,Industriell tillverkning
+5931,Verktygsuppsättare,Industriell tillverkning
+5933,"Slipare, metall",Industriell tillverkning
+5936,Cateringarbetare,"Hotell, restaurang, storhushåll"
+5937,Fräsare,Industriell tillverkning
+5938,"Borrare, metall",Industriell tillverkning
+5942,Metallsågare,Industriell tillverkning
+5944,Datasäkerhetsansvarig,Data/IT
+5945,"Svetsare, manuell",Industriell tillverkning
+5946,Gasskärare,Industriell tillverkning
+5947,Auktionist,"Försäljning, inköp, marknadsföring"
+5948,Kredithandläggare,"Administration, ekonomi, juridik"
+5949,Orderadministratör,"Försäljning, inköp, marknadsföring"
+5950,Butikskonsulent,"Försäljning, inköp, marknadsföring"
+5952,Speditör,"Försäljning, inköp, marknadsföring"
+5953,Skeppsklarerare/Waterclerk,"Försäljning, inköp, marknadsföring"
+5957,Transportplanerare,"Transport, distribution, lager"
+5958,Skeppsmäklare,"Försäljning, inköp, marknadsföring"
+5959,Utbildningsadministratör/Utbildningssekreterare,"Administration, ekonomi, juridik"
+5960,Chefssekreterare,"Administration, ekonomi, juridik"
+5961,Institutionssekreterare,"Administration, ekonomi, juridik"
+5962,Riksdagsstenograf,"Administration, ekonomi, juridik"
+5963,Klockare,"Administration, ekonomi, juridik"
+5964,Boutredare,"Administration, ekonomi, juridik"
+5965,Dataregistrerare,"Administration, ekonomi, juridik"
+5966,Sekreterare,"Administration, ekonomi, juridik"
+5967,Läkarsekreterare/Vårdadmin/Medicinsk sekreterare,"Administration, ekonomi, juridik"
+5968,Registrator,"Administration, ekonomi, juridik"
+5969,Traffic,"Försäljning, inköp, marknadsföring"
+5971,Industriplåtslagare,Industriell tillverkning
+5972,Byggnadsplåtslagare,Bygg och anläggning
+5973,Bilplåtslagare/Bilskade- och karosserireparatör,Industriell tillverkning
+5975,Cisternreparatör,Industriell tillverkning
+5976,Grovplåtslagare,Industriell tillverkning
+5979,Dykare,Bygg och anläggning
+5980,Stenkrosskötare,Industriell tillverkning
+5981,"Processoperatör, malmanrikning",Industriell tillverkning
+5982,Brunnsborrare,Bygg och anläggning
+5984,Väderobservatör,"Installation, drift, underhåll"
+5985,Automatskötare,"Installation, drift, underhåll"
+5986,Miljöarbetare/Renhållningsarbetare,Sanering och renhållning
+5987,Diversearbetare,"Installation, drift, underhåll"
+5988,Revisorsassistent,"Administration, ekonomi, juridik"
+5989,Redovisningsekonom,"Administration, ekonomi, juridik"
+5990,Badvakt,Säkerhet och bevakning
+5991,Ventilationsplåtslagare,Bygg och anläggning
+5993,Industrirobotoperatör,"Installation, drift, underhåll"
+5994,Kundvagnsuppsamlare,"Installation, drift, underhåll"
+5996,Systemansvarig,Data/IT
+5997,PC-samordnare,Data/IT
+5999,Arborrare,Industriell tillverkning
+6000,Svarvare,Industriell tillverkning
+6003,"Avsynare, metallprodukter",Industriell tillverkning
+6004,CNC-operatör/FMS-operatör,Industriell tillverkning
+6006,Demontör/Återvinningsarbetare,Sanering och renhållning
+6008,Privatekonomisk rådgivare,"Administration, ekonomi, juridik"
+6011,Gjutare,Industriell tillverkning
+6012,Garderobiär/Garderobvaktmästare,"Installation, drift, underhåll"
+6013,Tivoliarbetare,"Installation, drift, underhåll"
+6015,Artistförmedlare,"Försäljning, inköp, marknadsföring"
+6016,Gjuterioperatör,Industriell tillverkning
+6018,"Processoperatör, stålindustri","Installation, drift, underhåll"
+6020,Tråddragare,Industriell tillverkning
+6021,"Processoperatör, värmebehandling",Industriell tillverkning
+6022,Metalltryckare,Industriell tillverkning
+6024,Ekonomiassistent,"Administration, ekonomi, juridik"
+6026,Kontorskassör,"Administration, ekonomi, juridik"
+6027,Dataoperatör,Data/IT
+6028,Valsverksoperatör,Industriell tillverkning
+6029,Skattejurist,"Administration, ekonomi, juridik"
+6030,Domare,"Administration, ekonomi, juridik"
+6031,Åklagare,"Administration, ekonomi, juridik"
+6032,Advokat,"Administration, ekonomi, juridik"
+6037,Tolk,"Kultur, media, design"
+6038,Lingvist,"Kultur, media, design"
+6040,Nationalekonom,"Administration, ekonomi, juridik"
+6041,Arkeolog,"Administration, ekonomi, juridik"
+6044,Konsthantverkare,Hantverk
+6047,Skulptör,"Kultur, media, design"
+6050,Dansare,"Kultur, media, design"
+6051,Skådespelare,"Kultur, media, design"
+6052,Mimartist,"Kultur, media, design"
+6053,Dockspelare,"Kultur, media, design"
+6054,Sociolog,"Administration, ekonomi, juridik"
+6056,Journalist/Reporter,"Kultur, media, design"
+6059,Dirigent,"Kultur, media, design"
+6067,Regissör,"Kultur, media, design"
+6068,Vågskötare,Industriell tillverkning
+6072,Kronofogde,"Administration, ekonomi, juridik"
+6073,Skolledare,Chefer och verksamhetsledare
+6083,Idrottskonsulent,Pedagogik
+6085,Ljudtekniker,"Kultur, media, design"
+6086,Ljussättare,"Kultur, media, design"
+6095,Cirkusartist,"Kultur, media, design"
+6096,Medicinteknisk ingenjör,Yrken med teknisk inriktning
+6097,"Utbildningskonsulent, skola",Pedagogiskt arbete
+6099,Danspedagog,Pedagogiskt arbete
+6100,Teaterpedagog,Pedagogik
+6101,Museipedagog/Museilärare,Pedagogik
+6102,Personalutbildare,Pedagogik
+6104,Naturskoleföreståndare,Pedagogik
+6105,Trafiklärare,Pedagogiskt arbete
+6106,Cirkelledare/Studiecirkelledare,Pedagogik
+6107,Hemslöjdskonsulent,Pedagogiskt arbete
+6109,"Sångare, populärmusik","Kultur, media, design"
+6110,"Musiker, populärmusik","Kultur, media, design"
+6111,Varietéartist,"Kultur, media, design"
+6112,Inläsare,"Kultur, media, design"
+6113,Programvärd/Programvärdinna,"Kultur, media, design"
+6116,Larmoperatör,Säkerhet och bevakning
+6118,OB-assistent,"Kultur, media, design"
+6119,Biografmaskinist,"Kultur, media, design"
+6120,Ortopedingenjör,Yrken med teknisk inriktning
+6121,Tandtekniker,Yrken med teknisk inriktning
+6122,Mediepedagog,Pedagogik
+6149,Originalare,"Kultur, media, design"
+6150,Illustratör,"Kultur, media, design"
+6151,Kostymtecknare,"Kultur, media, design"
+6152,Dekoratör,"Kultur, media, design"
+6153,Redigerare,"Kultur, media, design"
+6154,Förlagsredaktör,"Kultur, media, design"
+6156,Copywriter,"Administration, ekonomi, juridik"
+6158,Författare,"Kultur, media, design"
+6159,Informatör/Kommunikatör,"Administration, ekonomi, juridik"
+6160,Teknikinformatör,"Administration, ekonomi, juridik"
+6164,Rekvisitör,"Kultur, media, design"
+6165,Studiovärdinna,"Administration, ekonomi, juridik"
+6166,Scenmästare,"Kultur, media, design"
+6167,Scripta,"Kultur, media, design"
+6168,Produktionsassistent,"Kultur, media, design"
+6169,Kostymmästare,Hantverk
+6170,Professionell idrottsutövare,Pedagogiskt arbete
+6172,Glasbruksarbetare,Hantverk
+6174,Skomakare/Skoreparatör,Hantverk
+6175,"Processoperatör, glas",Industriell tillverkning
+6176,Tegelbruksarbetare,Industriell tillverkning
+6178,Bankjurist,"Administration, ekonomi, juridik"
+6179,Förvaltningsjurist,"Administration, ekonomi, juridik"
+6180,Immaterialrättsjurist,"Administration, ekonomi, juridik"
+6181,Bolagsjurist,"Administration, ekonomi, juridik"
+6182,Miljöjurist,"Administration, ekonomi, juridik"
+6183,Koreograf,"Kultur, media, design"
+6184,Folkhögskolelärare,Pedagogiskt arbete
+6187,Scannertekniker/Scanneroperatör,"Kultur, media, design"
+6188,"TOM, Technical Operation Manager","Kultur, media, design"
+6189,Ljustekniker,"Kultur, media, design"
+6191,Socialantropolog,"Administration, ekonomi, juridik"
+6192,Sadelmakare,Hantverk
+6193,Art Director/AD,"Kultur, media, design"
+6194,Fartygsbefäl,"Transport, distribution, lager"
+6196,Skorstensfejare/Sotare,Sanering och renhållning
+6197,Saneringsarbetare,Sanering och renhållning
+6198,Matros,"Transport, distribution, lager"
+6199,"Motorman, fartyg","Installation, drift, underhåll"
+6200,Museiassistent,"Administration, ekonomi, juridik"
+6201,Gnistare,Industriell tillverkning
+6204,Betongblandare,Industriell tillverkning
+6206,"Processoperatör, cementtillverkning",Industriell tillverkning
+6207,Betongvaruarbetare,Industriell tillverkning
+6209,Stenmaskinskötare,Industriell tillverkning
+6211,Licenskontrollant,"Installation, drift, underhåll"
+6216,Mätningsingenjör/MBK-ingenjör,Yrken med teknisk inriktning
+6219,"Kontrollingenjör, elkraft",Yrken med teknisk inriktning
+6221,"Produktionsingenjör, elektronik",Yrken med teknisk inriktning
+6222,"Kontrollingenjör, elektronik",Yrken med teknisk inriktning
+6223,"Serviceingenjör, elektronik",Yrken med teknisk inriktning
+6227,"Kontrollingenjör, maskin",Yrken med teknisk inriktning
+6228,"Serviceingenjör, maskin",Yrken med teknisk inriktning
+6232,"Kontrollingenjör, kemiteknik",Yrken med teknisk inriktning
+6233,"Serviceingenjör, kemiteknik",Yrken med teknisk inriktning
+6234,"Produktionsingenjör, gruv, metallurgi",Yrken med teknisk inriktning
+6235,"Kontrollingenjör, gruv, metallurgi",Yrken med teknisk inriktning
+6238,"Kontrollingenjör, textil, trä, glas, förpackn.",Yrken med teknisk inriktning
+6239,Livsmedelstekniker,Yrken med teknisk inriktning
+6240,Vapenmekaniker,Hantverk
+6241,"Personbilsförare, persontransporter","Transport, distribution, lager"
+6242,Taxiförare/Taxichaufför,"Transport, distribution, lager"
+6247,"Tillskärare, konfektion",Hantverk
+6248,Pappersvaruarbetare,Industriell tillverkning
+6250,Formgivare,"Kultur, media, design"
+6251,Familjerättsjurist,"Administration, ekonomi, juridik"
+6254,Arbetsrättsjurist,"Administration, ekonomi, juridik"
+6257,Bildingenjör,"Kultur, media, design"
+6258,Scenograf,"Kultur, media, design"
+6259,Sufflör,"Kultur, media, design"
+6260,Inspicient,"Kultur, media, design"
+6262,Bibliotekschef,Chefer och verksamhetsledare
+6263,"Avdelningschef, statlig",Chefer och verksamhetsledare
+6264,Agronom,Naturbruk
+6265,Hortonom,Naturbruk
+6266,Jägmästare,Naturbruk
+6267,Lantmästare,Naturbruk
+6268,Trädgårdsingenjör/Trädgårdstekniker,Naturbruk
+6269,Landskapsingenjör,Naturbruk
+6270,Fiskerikonsulent,Naturbruk
+6271,"Lantbrukare, växtodling",Naturbruk
+6272,"Gårdsmästare, växtodling/Rättare, växtodling",Naturbruk
+6273,"Trädgårdsmästare, odling",Naturbruk
+6274,"Trädgårdsarbetare/Plantskolearbetare, trädgård",Naturbruk
+6275,Trädgårdsanläggare/Trädgårdsanläggningsarbetare,Naturbruk
+6277,"Lantbrukare, djuruppfödning",Naturbruk
+6279,"Djurskötare, djuruppfödning",Naturbruk
+6280,"Avbytare, jordbruk",Naturbruk
+6281,"Djurskötare, häst",Naturbruk
+6282,"Djurskötare, fjäderfä",Naturbruk
+6283,Husdjurstekniker,Naturbruk
+6285,"Djurskötare, djurpark",Naturbruk
+6286,Hundskötare/Hundvårdare,Naturbruk
+6287,"Lantbrukare, blandad drift",Naturbruk
+6288,"Gårdsmästare,blandad drift/Rättare,blandad drift",Naturbruk
+6293,Virkesmätare,Naturbruk
+6294,Idrottsplatsvaktmästare/Idrottsplatsarbetare,"Installation, drift, underhåll"
+6297,Screentryckare,Industriell tillverkning
+6299,"Gravör, tryckmedier",Industriell tillverkning
+6300,Maskinbokbindare/Bokbinderiarbetare,Industriell tillverkning
+6302,Organisationsutvecklare,"Administration, ekonomi, juridik"
+6304,Konsumentvägledare,"Administration, ekonomi, juridik"
+6305,Biolog,Naturvetenskap
+6307,Jaktvårdare/Viltvårdare,Naturbruk
+6308,Massör/Massageterapeut,Kropps- och skönhetsvård
+6309,Installationselektriker,"Installation, drift, underhåll"
+6313,Filmredigerare,"Kultur, media, design"
+6314,Marknadsassistent,"Försäljning, inköp, marknadsföring"
+6317,Vårdare/Arbetshandledare/Boendestödjare,Yrken med social inriktning
+6318,Controller,"Administration, ekonomi, juridik"
+6319,Stuckatör,Bygg och anläggning
+6320,Modell,"Försäljning, inköp, marknadsföring"
+6321,"Fraktexpeditör, flyg","Transport, distribution, lager"
+6322,Möbelsnickare,Hantverk
+6323,Modellsnickare,Hantverk
+6324,Företagsledare,Chefer och verksamhetsledare
+6325,Bostadsförmedlare,"Administration, ekonomi, juridik"
+6326,Soliditetsupplysare,"Administration, ekonomi, juridik"
+6327,Personalchef/HR-chef,Chefer och verksamhetsledare
+6329,Ordermottagare,"Försäljning, inköp, marknadsföring"
+6330,Tullkontorist,"Administration, ekonomi, juridik"
+6340,Lantbruksinspektor,Naturbruk
+6342,Pälsdjursskötare,Naturbruk
+6343,Försöksdjurskötare/Försöksdjurstekniker,Naturbruk
+6344,Jägare,Naturbruk
+6345,Träförgyllare,Hantverksyrken
+6348,Flygklarerare,Transport
+6349,Transportledare,"Transport, distribution, lager"
+6353,Lagerchef,Chefer och verksamhetsledare
+6354,Trafikchef,Chefer och verksamhetsledare
+6358,"Produktionschef, bygg",Chefer och verksamhetsledare
+6359,Apotekstekniker,"Försäljning, inköp, marknadsföring"
+6360,Tandvårdsassistent,Hälso- och sjukvård
+6361,Obduktionstekniker/Obduktionsassistent,Hälso- och sjukvård
+6362,Kommunchef,Chefer och verksamhetsledare
+6363,Chefredaktör,Chefer och verksamhetsledare
+6364,Universitetsrektor,Chefer och verksamhetsledare
+6365,"Kontorschef, bank",Chefer och verksamhetsledare
+6366,Fastighetschef,Chefer och verksamhetsledare
+6367,Ekonomichef,Chefer och verksamhetsledare
+6368,Försäljningschef,Chefer och verksamhetsledare
+6369,Byggmästare,Chefer och verksamhetsledare
+6373,Inköpschef,Chefer och verksamhetsledare
+6375,Fraktchef,Chefer och verksamhetsledare
+6376,Mediachef,Chefer och verksamhetsledare
+6377,Säkerhetschef,Chefer och verksamhetsledare
+6378,"Driftchef, trädgård",Naturbruk
+6379,"Kontorschef, offentlig förvaltning",Chefer och verksamhetsledare
+6383,"Dansare, show","Kultur, media, design"
+6388,Virkessorterare,Industriell tillverkning
+6389,"Maskinoperatör, hygienteknik",Industriell tillverkning
+6392,"Avdelningschef, kommun",Chefer och verksamhetsledare
+6395,"Kontorschef, utbildningsföretag",Chefer och verksamhetsledare
+6397,Teleområdeschef,Chefer och verksamhetsledare
+6398,Sjukhusdirektör,Chefer och verksamhetsledare
+6400,Handpaketerare,Industriell tillverkning
+6402,Lastare,"Transport, distribution, lager"
+6407,Plattsättare,Bygg och anläggning
+6408,Missionär,Yrken med social inriktning
+6409,"Maskinoperatör, läkemedel",Industriell tillverkning
+6411,Provsmakare,Industriell tillverkning
+6412,Elmontör,Industriell tillverkning
+6414,Kemitekniker,Yrken med teknisk inriktning
+6415,Elingenjör,Yrken med teknisk inriktning
+6417,Ugnsoperatör,"Installation, drift, underhåll"
+6421,"Lantbruksförman, blandad drift",Naturbruk
+6422,"Ladugårdsskötare, blandad drift",Naturbruk
+6423,"Ladugårdsförman, blandad drift",Naturbruk
+6427,"Djurskötare, gris",Naturbruk
+6430,"Ladugårdsföreståndare/Ladugårdsförman, djuruppf.",Naturbruk
+6433,"Djurskötare, får",Naturbruk
+6434,"Arrendator, djuruppfödning",Naturbruk
+6437,Farmaceut/Receptarie,Hälso- och sjukvård
+6440,"Researcher, rekrytering","Administration, ekonomi, juridik"
+6445,"Civilingenjör, produktion, gruv, metallurgi",Yrken med teknisk inriktning
+6446,"Civilingenjör, kvalitet, metallurgi",Yrken med teknisk inriktning
+6447,"Civilingenjör, process, kemiteknik",Yrken med teknisk inriktning
+6449,"Civilingenjör, kvalitet, kemiteknik",Yrken med teknisk inriktning
+6450,"Civilingenjör, VVS",Yrken med teknisk inriktning
+6453,"Civilingenjör, produktion, maskin",Yrken med teknisk inriktning
+6456,"Civilingenjör, konstruktion, maskin",Yrken med teknisk inriktning
+6458,"Civilingenjör, kvalitet, elektronik",Yrken med teknisk inriktning
+6459,"Civilingenjör, produktion, elektronik",Yrken med teknisk inriktning
+6460,"Civilingenjör, konstruktion, elektronik",Yrken med teknisk inriktning
+6463,"Civilingenjör, produktion, elkraft",Yrken med teknisk inriktning
+6466,"Civilingenjör, kvalitet, elkraft",Yrken med teknisk inriktning
+6467,"Civilingenjör, kontroll, elkraft",Yrken med teknisk inriktning
+6468,"Civilingenjör, konstruktion, elkraft",Yrken med teknisk inriktning
+6470,"Civilingenjör, drift och underhåll, elkraft",Yrken med teknisk inriktning
+6472,"Civilingenjör, anläggning, elkraft",Yrken med teknisk inriktning
+6473,Barnombudsman,"Administration, ekonomi, juridik"
+6474,Miljöchef,Chefer och verksamhetsledare
+6475,Teaterchef,Chefer och verksamhetsledare
+6483,"Civilingenjör, väg",Bygg och anläggning
+6484,"Civilingenjör, väg- och vattenbyggnad",Bygg och anläggning
+6485,"Civilingenjör, trafik",Bygg och anläggning
+6491,"Civilingenjör, hamn",Bygg och anläggning
+6494,"Civilingenjör, byggnadskonstruktion",Bygg och anläggning
+6497,"Civilingenjör, anläggning",Bygg och anläggning
+6500,"Civilingenjör, kemiteknik",Yrken med teknisk inriktning
+6502,"Civilingenjör, lantmäteri","Administration, ekonomi, juridik"
+6504,"Civilingenjör, maskin",Yrken med teknisk inriktning
+6505,"Civilingenjör, el-tele",Yrken med teknisk inriktning
+6506,"Civilingenjör, elkraft",Yrken med teknisk inriktning
+6508,"Civilingenjör, bygg",Bygg och anläggning
+6509,"Civilingenjör, systemutveckling",Data/IT
+6514,Miljökemist,Naturvetenskap
+6516,Teamledare,Chefer och verksamhetsledare
+6520,"Jurist, allmän domstol","Administration, ekonomi, juridik"
+6521,Enhetschef inom social omsorg,Chefer och verksamhetsledare
+6522,Enhetschef inom socialtjänst,Chefer och verksamhetsledare
+6525,Rymdingenjör,Yrken med teknisk inriktning
+6526,"Intendenturpersonal, försvaret","Hotell, restaurang, storhushåll"
+6527,"Intendenturpersonal, sjöfart","Hotell, restaurang, storhushåll"
+6528,Användbarhetsdesigner,Data/IT
+6529,Användbarhetsexpert,Data/IT
+6532,Financial controller,"Administration, ekonomi, juridik"
+6533,Business controller,"Administration, ekonomi, juridik"
+6534,Accounting controller,"Administration, ekonomi, juridik"
+6535,Spa- och kurterapeut,Kropps- och skönhetsvård
+6548,Kontakttolk/Dialogtolk,"Kultur, media, design"
+6551,Stämningsman,"Administration, ekonomi, juridik"
+6553,Överdirektör,Chefer och verksamhetsledare
+6555,Väg- och vattenbyggnadsingenjör,Bygg och anläggning
+6557,VVS-ingenjör,Yrken med teknisk inriktning
+6558,Verksjurist,"Administration, ekonomi, juridik"
+6559,Varumärkesjurist,"Administration, ekonomi, juridik"
+6563,Tulldirektör,Chefer och verksamhetsledare
+6566,Trafikinspektör,Säkerhetsarbete
+6568,TMP/CTMP-operatör,Industriell tillverkning
+6570,Teleingenjör,Yrken med teknisk inriktning
+6572,Sångpedagog,Pedagogik
+6573,Styr- och reglertekniker,"Installation, drift, underhåll"
+6574,Stationär väktare/Receptionsväktare,Säkerhet och bevakning
+6575,Stadsdirektör,Chefer och verksamhetsledare
+6576,Stadsarkivarie,Chefer och verksamhetsledare
+6579,Sodahusoperatör,Industriell tillverkning
+6581,Träarbetare/Snickare,Bygg och anläggning
+6586,Riksdagsledamot,Chefer och verksamhetsledare
+6587,Flygplatsman/Ramppersonal,"Transport, distribution, lager"
+6590,"Produktionsingenjör, textil, trä, glas, förpackn",Yrken med teknisk inriktning
+6591,"Produktionsingenjör, maskin",Yrken med teknisk inriktning
+6592,"Produktionsingenjör, elkraft",Yrken med teknisk inriktning
+6593,"Produktionsingenjör, bygg",Bygg och anläggning
+6594,"Processingenjör, kemiteknik",Yrken med teknisk inriktning
+6597,"Organisationschef, kommun",Chefer och verksamhetsledare
+6602,Nätverkskonstruktör,Data/IT
+6603,Miljövårdsdirektör,Chefer och verksamhetsledare
+6606,"Maskinsnickare/Operatör, trävaruindustri",Industriell tillverkning
+6608,Länsråd,Chefer och verksamhetsledare
+6610,Länsantikvarie/1:e antikvarie,"Kultur, media, design"
+6614,Landstingsrevisor,"Administration, ekonomi, juridik"
+6619,"Konstruktör, textil, trä, glas, förpackningar",Yrken med teknisk inriktning
+6620,"Konstruktör, elkraft",Yrken med teknisk inriktning
+6621,Kommunrevisor,"Administration, ekonomi, juridik"
+6623,"Kanslichef, statlig",Chefer och verksamhetsledare
+6624,"Kanslichef, kommun",Chefer och verksamhetsledare
+6625,IT-tekniker/Datatekniker,Data/IT
+6626,IT-arkitekt/Lösningsarkitekt,Data/IT
+6628,Hyvelmästare,Industriell tillverkning
+6630,Förbundsdirektör,Chefer och verksamhetsledare
+6632,Fordonsingenjör,Yrken med teknisk inriktning
+6636,Fastbränsleeldare,Industriell tillverkning
+6637,"Drifttekniker, värmeverk","Installation, drift, underhåll"
+6639,Departementsråd,Chefer och verksamhetsledare
+6640,Departementschef,Chefer och verksamhetsledare
+6644,Civilförsvarschef,Chefer och verksamhetsledare
+6645,Byggnadskonstruktör,Bygg och anläggning
+6646,Butikschef,Chefer och verksamhetsledare
+6647,Brandchef,Chefer och verksamhetsledare
+6648,"Barnmorska, förlossning",Hälso- och sjukvård
+6650,Bangårdsoperatör,"Transport, distribution, lager"
+6652,Arbetsmiljöinspektör,Säkerhet och bevakning
+6653,Arbetsförmedlare,"Administration, ekonomi, juridik"
+6654,"Antagningschef, utbildning",Chefer och verksamhetsledare
+6655,Aktuarie,Naturvetenskap
+6656,Specialpedagog,Pedagogik
+6658,"Kassaledare, butik","Försäljning, inköp, marknadsföring"
+6666,Placeringsassistent,Yrken med social inriktning
+6667,Idrottsdomare,Pedagogik
+6668,Konduktör,"Transport, distribution, lager"
+6669,Peruk- och tupéfrisör,Kropps- och skönhetsvård
+6670,Affischör/Affischuppsättare,"Installation, drift, underhåll"
+6671,Tågvarnare,"Installation, drift, underhåll"
+6672,Roddare/Roadie,"Transport, distribution, lager"
+6676,Språkteknolog,"Kultur, media, design"
+6677,Datorlingvist/Datalingvist,Data/IT
+6681,Folkhälsoplanerare,"Administration, ekonomi, juridik"
+6682,Folkhälsoutvecklare,"Administration, ekonomi, juridik"
+6683,Hälsoplanerare,"Administration, ekonomi, juridik"
+6684,Kasinopersonal,"Hotell, restaurang, storhushåll"
+6686,Bohags- och flyttbilsförare,"Transport, distribution, lager"
+6687,Bygg- och anläggningsförare,"Transport, distribution, lager"
+6688,Kranbilsförare,"Transport, distribution, lager"
+6689,Specialtransportförare,"Transport, distribution, lager"
+6690,Liftdumper- och lastväxlarförare,"Transport, distribution, lager"
+6691,Renhållningsförare,"Transport, distribution, lager"
+6692,Sug- och spolbilsförare,"Transport, distribution, lager"
+6693,Skogstransportförare,"Transport, distribution, lager"
+6694,Djurtransportförare,"Transport, distribution, lager"
+6696,Floormanager,"Hotell, restaurang, storhushåll"
+6697,Inspector dealer,"Hotell, restaurang, storhushåll"
+6699,Hälsoinformatör,Yrken med social inriktning
+6700,Hälsopedagog,Yrken med social inriktning
+6704,Fjärrbilsförare,"Transport, distribution, lager"
+6705,Utlandsförare,Transport
+6710,"Forensiker, kemist",Naturvetenskapligt arbete
+6711,"Forensiker, fysiker",Naturvetenskap
+6712,"Forensiker, biomedicinsk analytiker",Naturvetenskap
+6717,Parkarbetare/Utemiljöarbetare/Miljövärd,Naturbruk
+6719,Trafiksamordnare,"Transport, distribution, lager"
+6723,Deponiarbetare,Sanering och renhållning
+6724,Elektroniksanerare,Sanering och renhållning
+6725,Industrisanerare,Sanering och renhållning
+6726,Kärnkraftsanerare,Sanering och renhållning
+6728,Account manager,"Försäljning, inköp, marknadsföring"
+6729,Key account manager,"Försäljning, inköp, marknadsföring"
+6731,Cytodiagnostiker,Hälso- och sjukvård
+6732,Informationsarkitekt,"Kultur, media, design"
+6739,Webbredaktör,"Kultur, media, design"
+6747,Församlingsdiakon,Socialt arbete
+6748,Sjukhusdiakon,Socialt arbete
+6751,Lastbilssäljare,"Försäljning, inköp, marknadsföring"
+6752,"Maskinsäljare, entreprenad","Försäljning, inköp, marknadsföring"
+6754,Tunnplåtslagare,Industriell tillverkning
+6758,Makroanalytiker,"Administration, ekonomi, juridik"
+6759,Ränteanalytiker,"Administration, ekonomi, juridik"
+6761,"Maskinoperatör, juice, frukt, grönt o veg. olja",Industriell tillverkning
+6762,Barista/Kaffebartender,"Hotell, restaurang, storhushåll"
+6763,Barmästare,"Hotell, restaurang, storhushåll"
+6765,Hundförare,Säkerhet och bevakning
+6766,Sjukhusvaktmästare,"Installation, drift, underhåll"
+6769,Arborist/Trädvårdare,Naturbruk
+6771,Säkerhetsrådgivare,Säkerhet och bevakning
+6773,"Räddningsledare, statlig räddningstjänst",Säkerhetsarbete
+6775,"Grönsaksodling, förman",Naturbruk
+6776,"Växthusodling, förman",Naturbruk
+6777,Prydnadsväxtodlare,Naturbruk
+6778,"Driftledare, skogsbruk",Chefer och verksamhetsledare
+6787,Stationsvärd,"Transport, distribution, lager"
+6789,Tillgänglighetskonsult,Säkerhet och bevakning
+6792,Discjockey,"Kultur, media, design"
+6794,Testförare,"Transport, distribution, lager"
+6796,Folkhälsosekreterare,Yrken med social inriktning
+6797,Trafiklots,Säkerhet och bevakning
+6798,Församlingspräst med specialuppgifter,Yrken med social inriktning
+6800,Oorganisk kemist,Naturvetenskap
+6801,Materialkemist,Naturvetenskap
+6802,Strukturkemist,Naturvetenskap
+6804,"Civilingenjör, forskning/utveckling, kemi",Yrken med teknisk inriktning
+6806,"Förvaltare, skogsbruk",Chefer och verksamhetsledare
+6807,"Områdeschef, skogsbruk",Chefer och verksamhetsledare
+6810,Bärplockare,Naturbruk
+6811,"Driftchef, fastighet","Installation, drift, underhåll"
+6812,Fastighetsingenjör,Bygg och anläggning
+6813,Kostekonom,"Hotell, restaurang, storhushåll"
+6818,Kommundirektör,Chefer och verksamhetsledare
+6819,Livsmedelsinspektör,Naturvetenskap
+6820,Personalsekreterare,"Administration, ekonomi, juridik"
+6823,Motorcykelmekaniker,"Installation, drift, underhåll"
+6824,Marinmekaniker,"Installation, drift, underhåll"
+6825,Etolog,Naturvetenskapligt arbete
+6826,Testledare,Data/IT
+6835,Digitaltryckare,Industriell tillverkning
+6836,Biståndsbedömare/Biståndshandläggare,Yrken med social inriktning
+6838,LSS-handläggare,Yrken med social inriktning
+6839,Heatsettryckare,Industriell tillverkning
+6840,Rehabhandläggare,Yrken med social inriktning
+6846,Informationsspecialist,"Kultur, media, design"
+6850,Coldsettryckare,Industriell tillverkning
+6851,Neuropsykolog,Hälso- och sjukvård
+6852,Samtalsterapeut,Yrken med social inriktning
+6854,Redovisningskonsult,"Administration, ekonomi, juridik"
+6857,Prepressoperatör,Industriell tillverkning
+6858,Bovärd/Fastighetsvärd/Husvärd,"Installation, drift, underhåll"
+6862,Personligt ombud,Yrken med social inriktning
+6863,Maskinmekaniker/Skogsmaskinmekaniker,"Installation, drift, underhåll"
+6871,Kolportör,Transport
+6872,HR-konsult/PA-konsult,"Administration, ekonomi, juridik"
+6873,HR-specialist/HR-adviser,"Administration, ekonomi, juridik"
+6874,Klinikapotekare,Hälso- och sjukvård
+6875,Taltjänsttolk,"Kultur, media, design"
+6876,Försäkringsförmedlare/Försäkringsmäklare,"Administration, ekonomi, juridik"
+6880,Begravningsrådgivare,Yrken med social inriktning
+6881,Borgerlig officiant,Yrken med social inriktning
+6882,Curator,"Kultur, media, design"
+6883,Turnéproducent för utställningar,"Försäljning, inköp, marknadsföring"
+6888,"Pressoperatör, tryckmedier",Industriell tillverkning
+6889,Signalman,Säkerhet och bevakning
+6890,Videografiker,"Kultur, media, design"
+6893,Utryckningsväktare,Säkerhet och bevakning
+6894,"Civilingenjör, kemi",Yrken med teknisk inriktning
+6897,"ARU, ansvarig reklamutgivare",Chefer och verksamhetsledare
+6900,"Civilingenjör, energi",Yrken med teknisk inriktning
+6902,Bioinformatiker,Naturvetenskap
+6904,Valideringsingenjör,Tekniskt arbete
+6906,Biomedicinare,Naturvetenskapligt arbete
+6916,"Lärling, beläggningsarbete",Bygg och anläggning
+6917,"Lärling, väg- och anläggningsarbetare",Bygg och anläggning
+6919,"Lärling, bergarbetare",Bygg och anläggning
+6920,"Lärling, betongarbetare",Bygg och anläggning
+6921,"Lärling, betonghåltagare",Bygg och anläggning
+6922,"Lärling, målare",Bygg och anläggning
+6923,"Lärling, byggnadsplåtslagare",Bygg och anläggning
+6924,"Lärling, ventilationsplåtslagare",Bygg och anläggning
+6925,"Lärling, träarbetare",Bygg och anläggning
+6926,"Lärling, ställningsbyggare",Bygg och anläggning
+6927,"Lärling, glastekniker",Hantverk
+6928,"Lärling, golvläggare",Bygg och anläggning
+6929,"Lärling, hissmontör","Installation, drift, underhåll"
+6930,"Lärling, installationselektriker","Installation, drift, underhåll"
+6932,"Lärling, VVS-montör",Bygg och anläggning
+6934,"Lärling, murare",Bygg och anläggning
+6935,"Lärling, plattsättare",Bygg och anläggning
+6937,"Lärling, tak- och tätskiktsmontör",Bygg och anläggning
+6938,"Lärling, undertaksmontör",Bygg och anläggning
+6943,"Avverkningsledare, skogsbruk",Naturbruk
+6944,"Mätningschef, virkesmätning",Naturbruk
+6945,"Distriktschef, skogsbruk",Chefer och verksamhetsledare
+6946,Skogsinspektor,Naturbruk
+6948,Skogsplanläggare,Naturbruk
+6949,Skogsekonom,Yrken med teknisk inriktning
+6951,Skogsbruksinstruktör,Pedagogik
+6952,Skogsvärderare,Yrken med teknisk inriktning
+6953,Skogsförvaltare,Chefer och verksamhetsledare
+6954,Skogsvårdschef,Chefer och verksamhetsledare
+6955,Virkeschef,Chefer och verksamhetsledare
+6956,Virkesområdeschef,Chefer och verksamhetsledare
+6957,"Skogsarbetare, plantering",Naturbruk
+6958,"Skogsarbetare, röjning",Naturbruk
+6959,"Skogsarbetare, motormanuell avverkning",Naturbruk
+6961,"Markberedningsförare, skogsbruk",Naturbruk
+6962,"Flismaskinförare, skogsbruk",Naturbruk
+6963,"Grävmaskinförare, skogsbruk",Naturbruk
+6968,Klinisk farmakolog,Hälso- och sjukvård
+6970,"Intervjuare, opinionsundersökning","Försäljning, inköp, marknadsföring"
+6995,Kinesiolog,Hälso- och sjukvård
+6997,Säkerhetsmontör,"Transport, distribution, lager"
+7000,Fastighetsmäklarassistent,"Försäljning, inköp, marknadsföring"
+7002,"Produktionstekniker, maskin/verkstad",Yrken med teknisk inriktning
+7008,Robotoperatör,"Installation, drift, underhåll"
+7012,Tågklarerare,"Transport, distribution, lager"
+7013,Fjärrtågklarerare,"Transport, distribution, lager"
+7017,Grillbiträde/Gatuköksbiträde,"Hotell, restaurang, storhushåll"
+7018,Mopedbud,Transport
+7019,Vinodlare,Naturbruk
+7020,Helpdesktekniker/Supporttekniker,Data/IT
+7022,Bildpedagog,Pedagogiskt arbete
+7023,Konstkonsult,"Kultur, media, design"
+7025,Utställningskoordinator,"Kultur, media, design"
+7030,Konservator,"Kultur, media, design"
+7042,Ljuddatatekniker,"Kultur, media, design"
+7043,Efterbearbetningsredaktör,"Kultur, media, design"
+7046,Webbtekniker,Data/IT
+7047,"Producent: kultur, media, film","Kultur, media, design"
+7048,Utställningsproducent,"Kultur, media, design"
+7051,Sändningstekniker,"Kultur, media, design"
+7062,Kameraassistent,"Kultur, media, design"
+7064,Produktionsekonom,"Administration, ekonomi, juridik"
+7066,Undertextare,"Kultur, media, design"
+7067,Nyhetstextare,"Kultur, media, design"
+7068,Redaktionsassistent,"Administration, ekonomi, juridik"
+7070,Svensktextare,"Kultur, media, design"
+7072,"Elektrikerassistent, film/TV","Kultur, media, design"
+7083,"Musiker, folkmusik","Kultur, media, design"
+7090,Turnéledare,"Försäljning, inköp, marknadsföring"
+7093,Mediehanterare,"Administration, ekonomi, juridik"
+7094,Utbildningskoordinator,Pedagogik
+7095,HR-assistent,"Administration, ekonomi, juridik"
+7096,Informationsassistent,"Administration, ekonomi, juridik"
+7097,Embryolog,Naturvetenskap
+7106,"Civilingenjör, bioteknik",Naturvetenskap
+7109,"Arbetsledare, måleri",Bygg och anläggning
+7110,"Arbetsledare, mureri",Bygg och anläggning
+7111,"Arbetsledare, golv",Bygg och anläggning
+7113,"Måleri, servicearbetare",Bygg och anläggning
+7114,Drift- och vägunderhållsarbetare,Bygg och anläggning
+7116,Prorektor,Chefer och verksamhetsledare
+7117,Utesäljare,"Försäljning, inköp, marknadsföring"
+7119,Äggplockare,Naturbruk
+7120,Flyktingassistent,Socialt arbete
+7126,Lärare i praktiska och estetiska ämnen,Pedagogik
+7127,Lärare i gymnasiet,Pedagogik
+7128,Lärare i gymnasiet - yrkesämnen,Pedagogik
+7131,Läromedelsassistent,"Administration, ekonomi, juridik"
+7133,Automationselektriker,"Installation, drift, underhåll"
+7134,Relationsmarknadsförare,"Försäljning, inköp, marknadsföring"
+7135,Data Warehouse specialist,Data/IT
+7136,Skidpatrullör/Pistör,Säkerhet och bevakning
+7138,Universitets- och högskolelektor,Pedagogik
+7139,Universitets- och högskoleadjunkt,Pedagogik
+7141,"Arbetsledare, ventilation",Bygg och anläggning
+7142,"Arbetsledare, VVS",Bygg och anläggning
+7146,Operachef,Chefer och verksamhetsledare
+7147,FAD (First assistant director),"Kultur, media, design"
+7148,"Projektledare: kultur, media, film","Kultur, media, design"
+7150,Turnéläggare,"Försäljning, inköp, marknadsföring"
+7153,Eventproducent,"Kultur, media, design"
+7154,Inspelningsassistent,"Kultur, media, design"
+7155,Inspelningskoordinator,"Kultur, media, design"
+7156,Konstpedagog,Pedagogiskt arbete
+7158,Försäkringsförmedlarassistent,"Försäljning, inköp, marknadsföring"
+7160,Torgförsäljare/Marknadsförsäljare,"Försäljning, inköp, marknadsföring"
+7161,Bensinstationsföreståndare/Stationschef,"Försäljning, inköp, marknadsföring"
+7162,Skogsbrukare,Naturbruk
+7163,Modersmålslärare/Modersmålspedagog,Pedagogik
+7164,Lärare i prakt./estet och annat ämne,Pedagogik
+7165,Lärare i musik- och kulturskolan,Pedagogik
+7168,"Väg- och anläggningsarbetare, utan yrkesbevis",Bygg och anläggning
+7169,"Beläggningsarbetare, utan yrkesbevis",Bygg och anläggning
+7170,"Banarbetare, utan behörighetsbevis",Bygg och anläggning
+7171,"Bergarbetare, utan yrkesbevis",Bygg och anläggning
+7172,"Betongarbetare, utan yrkesbevis",Bygg och anläggning
+7174,"Golvläggare, utan yrkesbevis",Bygg och anläggning
+7175,"Betonghåltagare, utan yrkesbevis",Bygg och anläggning
+7176,"Murare, utan yrkesbevis",Bygg och anläggning
+7177,"Plattsättare, utan yrkesbevis",Bygg och anläggning
+7178,"Stenmontör, utan yrkesbevis",Bygg och anläggning
+7180,"Ställningsbyggare, utan yrkesbevis",Bygg och anläggning
+7181,"Tak- och tätskiktsmontör, utan yrkesbevis",Bygg och anläggning
+7182,"Träarbetare/Snickare, utan yrkesbevis",Bygg och anläggning
+7183,"Undertaksmontör, utan yrkesbevis",Bygg och anläggning
+7184,Fasadputsare,Bygg och anläggning
+7186,Golvslipare/trä,Bygg och anläggning
+7187,Husmontör,Bygg och anläggning
+7188,Stenmontör,Bygg och anläggning
+7189,"Lärling, stenmontör",Bygg och anläggning
+7190,Ventilationsmontör,Bygg och anläggning
+7191,Betongelementmontör,Bygg och anläggning
+7192,"Fogarbetare, hus och anläggning",Bygg och anläggning
+7193,"Golvbeläggningsarbetare, industri",Bygg och anläggning
+7194,Skorstenstätare,Bygg och anläggning
+7195,Sprinklermontör,Bygg och anläggning
+7196,"Lärling, mobilkranförare",Bygg och anläggning
+7197,"Lärling, tornkranförare",Bygg och anläggning
+7198,Värmepumpsmontör,Bygg och anläggning
+7199,VVS-tekniker,Yrken med teknisk inriktning
+7200,Musikproducent,"Kultur, media, design"
+7201,"Sångare, folkmusik","Kultur, media, design"
+7202,"Musiker, klassisk musik","Kultur, media, design"
+7203,Konsertarrangör,"Försäljning, inköp, marknadsföring"
+7204,Creative director/CD,"Kultur, media, design"
+7211,Butikskommunikatör/Visual merchandiser,"Kultur, media, design"
+7213,Bandschaktarförare,Bygg och anläggning
+7214,Bandlastarförare,Bygg och anläggning
+7216,"Grävlastarförare, anläggning",Bygg och anläggning
+7221,"Lärling, beläggningsmaskinförare",Bygg och anläggning
+7223,"Lärling, grävmaskinförare",Bygg och anläggning
+7230,Fasadrengörare,Sanering och renhållning
+7231,Rostskyddsmålare,Industriell tillverkning
+7232,Produktionskoordinator,"Kultur, media, design"
+7233,Platskoordinator,"Kultur, media, design"
+7234,"Platschef, film/TV","Kultur, media, design"
+7236,AT-läkare,Hälso- och sjukvård
+7237,ST-läkare,Hälso- och sjukvård
+7238,Specialistläkare,Hälso- och sjukvård
+7239,Läkare,Hälso- och sjukvård
+7242,"Driftchef, skogsbruk",Chefer och verksamhetsledare
+7243,"Plantskolearbetare, skog",Naturbruk
+7244,"Sjuksköterska, äldreomsorg och -vård/geriatrik",Hälso- och sjukvård
+7246,"Dekorationsmålare, bygg","Kultur, media, design"
+7247,"Teleskoptruckförare, anläggning",Bygg och anläggning
+7249,Teleskoptruckförare,"Transport, distribution, lager"
+7252,Ventilationsingenjör,Yrken med teknisk inriktning
+7253,Ventilationstekniker,Bygg och anläggning
+7254,"Platschef, anläggning",Chefer och verksamhetsledare
+7255,"Produktionschef, anläggning",Chefer och verksamhetsledare
+7259,Skyddsrumsinspektör,Säkerhet och bevakning
+7260,Vägingenjör,Bygg och anläggning
+7261,Entreprenadingenjör,Bygg och anläggning
+7262,"Drift- och underhållsingenjör, anläggning",Bygg och anläggning
+7263,"Civilingenjör, forskning inom bygg/anläggning",Bygg och anläggning
+7264,Isoleringsplåtslagare,Bygg och anläggning
+7265,"Lärling, VVS-isolerare",Bygg och anläggning
+7266,"Lärling, isoleringsplåtslagare",Bygg och anläggning
+7267,"Lärling, industrielektriker","Installation, drift, underhåll"
+7268,"Civilingenjör, järnväg",Bygg och anläggning
+7269,Professor,Pedagogik
+7270,Hantverkspedagog,Yrken med social inriktning
+7271,Baxare,"Transport, distribution, lager"
+7272,"Barnmorska, ungdomsmottagning",Hälso- och sjukvård
+7273,"Barnsjuksköterska, akutmottagning",Hälso- och sjukvård
+7274,"MAS, medicinskt ansvarig sjuksköterska",Hälso- och sjukvård
+7277,Företagssjuksköterska/Företagssköterska,Hälso- och sjukvård
+7279,"Driftingenjör, el-tele",Tekniskt arbete
+7281,Verktygskonstruktör,Yrken med teknisk inriktning
+7282,"Trafikplanerare, offentlig förvaltning","Administration, ekonomi, juridik"
+7283,Personlig tränare/PT,Pedagogiskt arbete
+7284,"Automationsingenjör, elkraft",Yrken med teknisk inriktning
+7286,"Automationstekniker, el",Yrken med teknisk inriktning
+7287,"Automationstekniker, elektronik",Yrken med teknisk inriktning
+7288,"Automationstekniker, maskin",Yrken med teknisk inriktning
+7289,"Automationsingenjör, maskin",Yrken med teknisk inriktning
+7292,PTP-psykolog,Hälso- och sjukvård
+7294,"Forskare, IT",Data/IT
+7295,Lärare i förskoleklass,Pedagogiskt arbete
+7296,"Sjuksköterska, grundutbildad",Hälso- och sjukvård
+7297,Biträdande rektor,Chefer och verksamhetsledare
+7298,Skötare,Hälso- och sjukvård
+7299,Ortodontiassistent,Hälso- och sjukvård
+7300,ST-tandläkare,Hälso- och sjukvård
+7302,"Avdelningschef, landsting",Chefer och verksamhetsledare
+7303,"Förvaltningschef, landsting",Chefer och verksamhetsledare
+7304,Landstingsdirektör,Chefer och verksamhetsledare
+7305,"Enhetschef, hälso- och sjukvård",Chefer och verksamhetsledare
+7306,Värmeverkschef,Chefer och verksamhetsledare
+7307,"Platschef, bilprovning",Chefer och verksamhetsledare
+7308,"Distriktschef, bilprovning",Chefer och verksamhetsledare
+7311,Glaspolerare,Hantverksyrken
+7312,Make-up artist,Kropps- och skönhetsvård
+7313,Modersmålslärare i gymnasiet,Pedagogik
+7314,Modersmålslärare i grundskolan,Pedagogik
+7315,Planarkitekt,Yrken med teknisk inriktning
+7316,Anonym konsument,Socialt arbete
+7317,Vitvarumontör,"Transport, distribution, lager"
+7318,"Civilingenjör, teknisk fysik",Yrken med teknisk inriktning
+7319,Affärsarkitekt,"Administration, ekonomi, juridik"
+7321,"Processtekniker, vattenrening","Installation, drift, underhåll"
+7324,Utvecklingschef,Chefer och verksamhetsledare
+7325,Marinmeteorolog,Naturvetenskap
+7326,Maskinkonstruktör,Yrken med teknisk inriktning
+7327,Elektronikkonstruktör,Yrken med teknisk inriktning
+7328,"Medlemsvärvare, intresseorg./Telefonkommunikatör","Försäljning, inköp, marknadsföring"
+7329,Renserioperatör,Industriell tillverkning
+7335,"Processoperatör, smältverk","Installation, drift, underhåll"
+7337,"Maskinist, energi","Installation, drift, underhåll"
+7338,Dataingenjör,Yrken med teknisk inriktning
+7339,Barchef,"Hotell, restaurang, storhushåll"
+7340,"Handformare, gjuteri",Industriell tillverkning
+7343,Trailerreparatör,"Installation, drift, underhåll"
+7344,Hygiensjuksköterska,Hälso- och sjukvård
+7345,Uroterapeut,Hälso- och sjukvård
+7346,Stomiterapeut,Hälso- och sjukvård
+7349,Ögonsjuksköterska/Oftamologassistent,Hälso- och sjukvård
+7351,Onkologisjuksköterska,Hälso- och sjukvård
+7352,"Sjuksköterska, geriatrisk vård",Hälso- och sjukvård
+7353,"Steriltekniker/Undersköterska, sterilcentral",Hälso- och sjukvård
+7354,Lantbruksekonom,Naturbruk
+7355,Statssekreterare,Chefer och verksamhetsledare
+7358,Tågledare,"Transport, distribution, lager"
+7361,Flygledarassistent,"Transport, distribution, lager"
+7362,FDO (Flight Data Operator),"Transport, distribution, lager"
+7363,Biltestkoordinator,"Transport, distribution, lager"
+7364,Arkoffsettryckare,Industriell tillverkning
+7366,Plåtbearbetare,Industriell tillverkning
+7371,Badvaktmästare,"Installation, drift, underhåll"
+7372,"Arbetsledare, tryckeri",Industriell tillverkning
+7373,"Maskinoperatör, hårdband",Industriell tillverkning
+7374,"Maskinoperatör, mjukband",Industriell tillverkning
+7375,"Falsare, bokbinderi",Industriell tillverkning
+7376,"Grafisk operatör, digital produktion",Industriell tillverkning
+7377,Stålbyggare,Industriell tillverkning
+7378,"Civilingenjör, medicinsk teknik",Yrken med teknisk inriktning
+7382,SFI-lärare,Pedagogik
+7383,Lädervaruarbetare,Industriell tillverkning
+7385,Kantpressare,Industriell tillverkning
+7386,Ortoptist,Hälso- och sjukvård
+7387,Läkeeurytmist,Hälso- och sjukvård
+7396,Perfusionist,Tekniskt arbete
+7399,Virkesköpare/Virkesinköpare,Naturbruk
+7400,"Servicetekniker, data","Installation, drift, underhåll"
+7401,Domstolssekreterare,"Administration, ekonomi, juridik"
+7403,Speciallärare,Pedagogik
+7404,"Arbetsledare, rivning",Bygg och anläggning
+7406,"Avdelningschef, smältverk",Industriell tillverkning
+7407,"Forskningsingenjör, kemi",Tekniskt arbete
+7408,"Laboratorieingenjör, metallurgi",Yrken med teknisk inriktning
+7409,"Produktionsingenjör, kemi",Yrken med teknisk inriktning
+7410,"Processutvecklare, kemi",Yrken med teknisk inriktning
+7411,"Mättekniker, kemi",Yrken med teknisk inriktning
+7412,Underhållsplanerare,Yrken med teknisk inriktning
+7413,"Utvecklingsingenjör, metallurgi",Yrken med teknisk inriktning
+7414,"Utvecklingsingenjör, kemi",Yrken med teknisk inriktning
+7416,Underhållschef,Yrken med teknisk inriktning
+7419,Barnsköterska,Hälso- och sjukvård
+7420,Förskolechef,Chefer och verksamhetsledare
+7421,Kategorichef/Kategoriansvarig,Chefer och verksamhetsledare
+7422,"Matros, inre fart","Transport, distribution, lager"
+7424,Föredragande/Beredningsjurist,"Administration, ekonomi, juridik"
+7425,Trafikkoordinator,"Transport, distribution, lager"
+7426,Passagerarkoordinator,"Försäljning, inköp, marknadsföring"
+7427,"Civilingenjör, farkostteknik",Yrken med teknisk inriktning
+7428,Nämndsekreterare,"Administration, ekonomi, juridik"
+7429,Jobbcoach/Utbildningscoach,"Administration, ekonomi, juridik"
+7430,Podiater/Podiatriker,Hälso- och sjukvård
+7431,"Programmerare, PC-spel",Data/IT
+7432,"Programmerare, konsolspel",Data/IT
+7433,"Programmerare, mobilspel",Data/IT
+7435,"Programmerare, webbspel",Data/IT
+7436,Speltestare,Data/IT
+7437,Speldesigner,"Kultur, media, design"
+7438,Leveldesigner,"Kultur, media, design"
+7439,3D-grafiker,"Kultur, media, design"
+7440,"Grafiker, game concept artist","Kultur, media, design"
+7441,2D-grafiker,"Kultur, media, design"
+7442,"Grafiker, texturerare","Kultur, media, design"
+7443,Arrestantvakt/Arrestvakt,Säkerhet och bevakning
+7444,"Gruppchef, teknik",Chefer och verksamhetsledare
+7446,Stängselmontör,Bygg och anläggning
+7447,Bagerichef,Hantverk
+7448,Cityledare,Chefer och verksamhetsledare
+7449,Centrumledare,Chefer och verksamhetsledare
+7450,Biträdande butikschef,"Försäljning, inköp, marknadsföring"
+7456,Energideklarerare/Energiexpert,Säkerhet och bevakning
+7458,Skogsmästare,Naturbruk
+7459,"Arrendator, växtodling",Naturbruk
+7460,"Djurskötare, mjölk",Naturbruk
+7461,Meteorologisk observatör,Data/IT
+7463,Juristassistent/Paralegal,"Administration, ekonomi, juridik"
+7464,SQE Supplier Quality Engineer,Yrken med teknisk inriktning
+7465,Forskarassistent,Pedagogik
+7466,Biträdande universitetslektor,Pedagogik
+7467,Budget- och skuldrådgivare,"Administration, ekonomi, juridik"
+7468,Telefonförsäljare,"Försäljning, inköp, marknadsföring"
+7470,Gjutberedare,Industriell tillverkning
+7471,Smältare/Smältverksoperatör,"Installation, drift, underhåll"
+7475,"Läkemedelsansvarig, apotekare",Hälso- och sjukvård
+7476,"Läkemedelsansvarig, receptarie",Hälso- och sjukvård
+7477,"Processansvarig, ITIL",Data/IT
+7480,"Huvudtillsyningsman, järnväg","Transport, distribution, lager"
+7483,Byggledare,Bygg och anläggning
+7484,"Projekteringsingenjör, bygg och anläggning",Bygg och anläggning
+7485,"Projekteringsingenjör, el-tele och elektronik",Yrken med teknisk inriktning
+7486,"Projekteringsingenjör, maskin",Yrken med teknisk inriktning
+7487,"Projekteringsingenjör, gruv och metallurgi",Yrken med teknisk inriktning
+7488,Järnvägsingenjör,Bygg och anläggning
+7489,Centrumutvecklare/Handelsutvecklare,Chefer och verksamhetsledare
+7490,"Massaberedare, papper",Industriell tillverkning
+7491,"Civilingenjör, tillverkningsindustri",Yrken med teknisk inriktning
+7492,"Produktionsledare, tillverkningsindustri",Yrken med teknisk inriktning
+7493,"Produktionsplanerare, tillverkningsindustri",Yrken med teknisk inriktning
+7494,"Utvecklingsingenjör, tillverkningsindustri",Yrken med teknisk inriktning
+7495,"Konstruktör, tillverkningsindustri",Yrken med teknisk inriktning
+7496,"Automationstekniker, tillverkningsindustri",Yrken med teknisk inriktning
+7497,"Kalibreringsingenjör, tillverkningsindustri",Yrken med teknisk inriktning
+7498,"Produkttekniker, konfektion",Hantverksyrken
+7499,Mönsterkonstruktionsassistent,Hantverk
+7500,"Produktutvecklare, konfektion",Hantverk
+7501,Optikerassistent,"Försäljning, inköp, marknadsföring"
+7502,Socionom,Yrken med social inriktning
+7503,Upphandlare,"Försäljning, inköp, marknadsföring"
+7504,EU-handläggare,"Administration, ekonomi, juridik"
+7506,Trikåstickare,Industriell tillverkning
+7507,Fibertekniker/Optotekniker,"Installation, drift, underhåll"
+7508,Apotekschef,Chefer och verksamhetsledare
+7509,Talpedagog,Pedagogiskt arbete
+7510,Synpedagog,Pedagogik
+7511,Habiliteringspedagog,Socialt arbete
+7512,Utredningsassistent,"Administration, ekonomi, juridik"
+7513,Brandskyddsmålare,Industriell tillverkning
+7514,Miljö- och klimatstrateg,"Administration, ekonomi, juridik"
+7515,Kontraktsadjunkt,Yrken med social inriktning
+7516,Organist,"Kultur, media, design"
+7517,Chef inom kyrkogårdsförvaltningen,Chefer och verksamhetsledare
+7518,"Kanslichef/verksamhetschef, församling",Chefer och verksamhetsledare
+7519,Kyrkokamrer,Chefer och verksamhetsledare
+7520,"Processoperatör, metallindustri",Industriell tillverkning
+7521,"Processtekniker, tillverkningsindustri",Yrken med teknisk inriktning
+7522,"Kundserviceingenjör, tillverkningsindustri",Yrken med teknisk inriktning
+7525,Soldat/Sjöman,Militära yrken
+7526,Specialistofficer,Militära yrken
+7529,"Processtekniker, gjuteri",Tekniskt arbete
+7530,"Enhetschef, offentlig förvaltning",Chefer och verksamhetsledare
+7532,Samhällsvägledare,"Administration, ekonomi, juridik"
+7533,GIS-utvecklare,Data/IT
+7534,GIS-samordnare,"Administration, ekonomi, juridik"
+7535,Eventsäljare/Eventförsäljare,"Försäljning, inköp, marknadsföring"
+7536,Samplingspersonal,"Försäljning, inköp, marknadsföring"
+7537,Verksamhetsarkitekt,"Administration, ekonomi, juridik"
+7538,Verksamhetsanalytiker,"Administration, ekonomi, juridik"
+7540,Flödesoperatör,Bygg och anläggning
+7541,"Operatör, gruvventilation",Bygg och anläggning
+7543,Gruvbyggare,Bygg och anläggning
+7544,"Servicetekniker, tåg","Installation, drift, underhåll"
+7545,"Takmålare, plåt",Industriell tillverkning
+7546,"Forskningschef, museum",Chefer och verksamhetsledare
+7548,Vindkraftstekniker,"Installation, drift, underhåll"
+7549,Småmaskinsmekaniker,"Installation, drift, underhåll"
+7550,"Produktionschef, Posten",Chefer och verksamhetsledare
+7551,"Produktionsledare, Posten","Transport, distribution, lager"
+7552,Kundmäklare,"Administration, ekonomi, juridik"
+7553,"Chef, Corporate Finance",Chefer och verksamhetsledare
+7554,Aktiechef,Chefer och verksamhetsledare
+7555,Chef för valuta och fixed income,Chefer och verksamhetsledare
+7556,Trader,"Administration, ekonomi, juridik"
+7557,Backofficepersonal,"Administration, ekonomi, juridik"
+7559,Flygplansplåtslagare,Industriell tillverkning
+7560,Chefsbarnmorska,Chefer och verksamhetsledare
+7562,Skadedjurstekniker,Sanering och renhållning
+7563,Biträdande förskolechef,Chefer och verksamhetsledare
+7564,"Eltekniker, järnväg/Kontaktledningsmontör","Installation, drift, underhåll"
+7565,"Riskingenjör, risk management",Säkerhet och bevakning
+7567,Museitekniker,"Kultur, media, design"
+7568,Frontofficepersonal,"Administration, ekonomi, juridik"
+7569,Veterinärinspektör,Hälso- och sjukvård
+7570,"Programmerare, onlinespel",Data/IT
+7571,Radioloksoperatör,"Transport, distribution, lager"
+7573,"Arbetsledare, lager","Transport, distribution, lager"
+7574,Frisöraspirant,Kropps- och skönhetsvård
+7575,Interaktionsdesigner,Data/IT
+7576,Applikationsutvecklare/Apputvecklare,Data/IT
+7577,Applikationskonsult,Data/IT
+7578,"Verksamhetskonsult, IT",Data/IT
+7579,"Affärskonsult, IT",Data/IT
+7580,Djurvårdare,Naturbruk
+7582,Reservdelschef,"Transport, distribution, lager"
+7583,Sjöfartskontrollant/Hamnskyddskontrollant,Säkerhet och bevakning
+7584,Trafiknykterhetskontrollant,Säkerhetsarbete
+7585,"Uppräkningspersonal, bevakningsföretag","Försäljning, inköp, marknadsföring"
+7586,"Undersköterska, hemtjänst och äldreboende",Hälso- och sjukvård
+7587,"Undersköterska, vård- o specialavd. o mottagning",Hälso- och sjukvård
+7588,Gruppledare för kontorspersonal,"Administration, ekonomi, juridik"
+7589,Doktorand,Pedagogiskt arbete
+7590,IT-forensiker,Data/IT
+7591,Excerpist,"Administration, ekonomi, juridik"
+7592,"Charkuteriarbetare, slakteri",Industriell tillverkning
+7593,Slaktmästare,Industriell tillverkning
+7594,Kran- och hisstekniker,"Installation, drift, underhåll"
+7595,Länsjurist,"Administration, ekonomi, juridik"
+7596,Instruktör/Tränare inom specialidrott,Pedagogik
+7598,Ljusbordsoperatör,"Kultur, media, design"
+7599,"Operatör, scenmaskineri","Kultur, media, design"
+7600,Enterprise Architect,Data/IT
+7601,Systemarkitekt,Data/IT
+7602,Infrastrukturarkitekt,Data/IT
+7603,Radiolokförare,"Transport, distribution, lager"
+7604,Yogamassör,Hälso- och sjukvård
+7606,Aromaterapeut,Hälso- och sjukvård
+7609,Hårdvarukonstruktör,Yrken med teknisk inriktning
+7610,Borrtekniker,Bygg och anläggning
+7611,Kyl- och värmepumpsmontör,Bygg och anläggning
+7612,Kyl- och värmepumpstekniker,Bygg och anläggning
+7614,"CNC-operatör, trä",Industriell tillverkning
+7615,Trähusarbetare/Spikare,Industriell tillverkning
+7616,"Tapetserare, industriell tillverkning",Hantverk
+7617,"Tapetserare, hantverk",Hantverk
+7618,"Tillskärare, möbeltillverkning",Hantverk
+7620,"Sömmerska, möbeltillverkning",Hantverksyrken
+7621,Kravanalytiker,Data/IT
+7622,Lösullsinstallatör,Bygg och anläggning
+7623,Bredbandsinstallatör,Industriell tillverkning
+7624,DIT (Digital Imaging Technician),"Kultur, media, design"
+7626,Kommunikationsstrateg,"Administration, ekonomi, juridik"
+7627,Kundtjänstchef,Chefer och verksamhetsledare
+7628,Bygglovshandläggare,Säkerhet och bevakning
+7629,Fukttekniker,Säkerhet och bevakning
+7630,Designassistent,"Kultur, media, design"
+7631,Materialprovare,"Installation, drift, underhåll"
+7632,Backend-utvecklare,Data/IT
+7633,Frontend-utvecklare,Data/IT
+7634,VTS- och lotsoperatör,Säkerhetsarbete
+7636,"Trafikledare, spårburen trafik","Transport, distribution, lager"
+7637,Laseroperatör/Laserskärare,Industriell tillverkning
+7638,Anhörigkonsulent,Socialt arbete
+7639,Polisaspirant,Säkerhet och bevakning
+7640,Dykinstruktör,Pedagogik
+7641,Skidinstruktör/Skidlärare,Pedagogik
+7642,Ridinstruktör/Ridlärare,Pedagogik
+7643,Golfinstruktör/Golftränare,Pedagogiskt arbete
+7644,"Laborant, biologi",Yrken med teknisk inriktning
+7645,"Forensiker, biologi",Naturvetenskapligt arbete
+7646,"Hjullastarförare, godshantering",Bygg och anläggning
+7647,"Vaktgående maskinpersonal, sjöfart","Installation, drift, underhåll"
+7648,"Befaren maskinpersonal, sjöfart","Installation, drift, underhåll"
+7649,"Projektledare, bygg och anläggning",Bygg och anläggning
+7650,Rörinfodrare,Bygg och anläggning
+7651,Videojournalist/Videoreporter,"Kultur, media, design"
+7652,"Lärare i grundskolan, årskurs 1-3",Pedagogik
+7653,"Lärare i grundskolan, årskurs 4-6",Pedagogik
+7654,"Lärare i grundskolan, årskurs 7-9",Pedagogik
+7655,Skidliftvärd,"Installation, drift, underhåll"
+7656,Snöläggare,"Installation, drift, underhåll"
+7657,Äldrepedagog,Yrken med social inriktning
+7658,Ljuddesigner,"Kultur, media, design"
+7659,Statist,"Kultur, media, design"
+7661,Affärsutvecklare,"Administration, ekonomi, juridik"
+7662,Publikvärd,"Installation, drift, underhåll"
+7663,"Kock, à la carte","Hotell, restaurang, storhushåll"
+7664,"Kock, storhushåll","Hotell, restaurang, storhushåll"
+7665,"Forskare, samhällsvetenskap","Administration, ekonomi, juridik"
+7666,Utbildningshandläggare,"Administration, ekonomi, juridik"
+7667,Servicehandläggare,"Administration, ekonomi, juridik"
+7668,"Sektionschef, offentlig förvaltning",Chefer och verksamhetsledare
+7669,Stödassistent,Yrken med social inriktning
+7670,Stödpedagog,Yrken med social inriktning
+7671,"Mättekniker, geologi",Yrken med teknisk inriktning
+7672,"Fälttekniker, geologi",Yrken med teknisk inriktning
+7673,"Depåtekniker, prospektering",Yrken med teknisk inriktning
+7674,Borrkärnshanterare,Bygg och anläggning
+7675,"Avdelningschef, gruva",Chefer och verksamhetsledare
+7676,"Sektionschef, gruva",Chefer och verksamhetsledare
+7677,"Automationsingenjör, gruvteknik och metallurgi",Yrken med teknisk inriktning
+7678,"Slipare, finbearbetning",Industriell tillverkning
+7679,"Prototyptillverkare, metall",Industriell tillverkning
+7680,Personalutvecklare,"Administration, ekonomi, juridik"
+7681,Vindkraftsprojektör,Naturvetenskap
+7682,Regulatorisk handläggare,"Administration, ekonomi, juridik"
+7684,Colorist,"Kultur, media, design"
+7685,VFX Artist (Visual Effects Artist),"Kultur, media, design"
+7687,Gruppledare inom socialtjänst,Yrken med social inriktning
+7688,Biljettkontrollör,"Försäljning, inköp, marknadsföring"
+7689,Configuration Manager/CM,Data/IT
+7690,Anbudsansvarig/ Bid Manager,"Försäljning, inköp, marknadsföring"

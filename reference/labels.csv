@@ -1,0 +1,63 @@
+sample,ad_id,period,skills
+all tech,c217f3a64cb6f8c7a7be85ddbc2077a63a485a51,2024,AWS;Azure;C#;.NET;REST APIs;GraphQL;React;TypeScript;CI/CD;Agile/Scrum
+all tech,5c1f99ff2d4f4749820d95831c4d980938e9b8e7,2024,
+all tech,428e8e854c9e2f310a92abb8be0f3c09753bc474,2024,C++;Embedded
+all tech,dfa9838cc99e345695115347e946fd749d9eeabe,2024,Agile/Scrum;CI/CD;Java;Python
+all tech,e88844bb432198565ba1e60ebc18bd5efe8f468e,2024,Embedded;C;C++;Java;Unit Testing
+all tech,dc6d8b9358324712425162537bc0bc26c5482734,2024,MATLAB;Python
+all tech,2ac31984761b6d36c77cd899f39efc190c6509fc,2024,GDPR
+all tech,2e83464322b6fffa0ae50382f043be009535b85d,2024,SQL;Power BI;Excel
+all tech,25379937,2021,
+all tech,25279887,2021,SQL;SQL Server;MongoDB;Oracle;Data Modelling
+all tech,25291266,2021,Agile/Scrum
+all tech,25179487,2021,JavaScript;Agile/Scrum
+all tech,25156290,2021,
+all tech,24941313,2021,Agile/Scrum
+all tech,24815873,2021,
+all tech,24576023,2021,Java;Agile/Scrum;Oracle;SQL Server;SQL;Linux;REST APIs;OpenShift
+all tech,91ae72893310770447d58e31ef8bb920502c6128,2025,
+all tech,0ffa1fa60b6f57caf6fce03a78dd69f2590d1711,2025,
+all tech,8e4478dc12574c2e24c12dfa6f213b0915214a4e,2025,
+all tech,9125be5d71ba64ae414773996832f355cebbc25e,2025,Node.js;TypeScript;React;GraphQL
+all tech,a2d3cd245cf89ba992856e14587bd245d7f20932,2025,
+all tech,c7b3f069f757cf09a7a55bb95aeeac02f044bbcf,2025,
+all tech,eaa99a3ce6fc13283780466329374757d1b9f17a,2025,CI/CD;Git;Microservices;Java;TypeScript;AWS;Kubernetes
+all tech,15542188d35a725f240ac60448730be348f1ed4c,2025,
+all tech,26794666,2022,Agile/Scrum
+all tech,524c6bcb00fe839abaf8cfd8c9228065051c163b,2023,
+all tech,6f4ef2c38995d6248d98b8f1d63297c5ec48231a,2023,Machine Learning
+all tech,c76f81e61ae0600a6203b11fca1214cc35c4f36c,2023,Embedded;GDPR
+all tech,3269486eb026dcee6fd4fe417b760faf7945b662,2023,Agile/Scrum
+all tech,fa65f103a2423d6ae2bd60f51c0ca7dce3ab2089,2023,Agile/Scrum
+all tech,43a8927327411b181f0cdc1939458d9696f73966,2023,Cyber Security
+all tech,68d038b5eda2b872c4f1dcd0da3f1acdcf6ce893,2023,.NET;Java;Angular;React;Azure
+all tech,cde469e61b1b0517508c8798ef6041adb44f57e6,2023,Java;C;C++;React;Angular
+all tech,24224596,2020,C++;Agile/Scrum;Unit Testing;GDPR
+all tech,ad5a68b52b2931700214b43629f48d4d84fb3ae4,2026-Q1,Cyber Security
+all tech,907a83c507b0bff7d52c18155c389500fd4b733c,2022,
+all tech,c20b1e78081e3e19ac0c95722455c28958826eae,2022,Python;Bash;PowerShell;Cyber Security
+all tech,d4c701311d7a78be1f944289f4213cbef101e1ff,2022,
+all tech,f0e8a913f83f52647e4773136c5f04ac5b23c7aa,2022,SQL Server;SQL
+all tech,05af3d4004bca34b1d510c08cd67461174b43840,2022,Cyber Security
+all tech,c4943d32c5aef03082dc3c9ac63086bdbf9855a6,2022,SAP;Java
+all tech,8142098,2019,.NET;Cyber Security
+all tech,8234009,2019,
+all tech,23464506,2019,
+all tech,23560977,2019,Node.js;Kafka;Kubernetes;Google Cloud;AWS;Azure;Jira;Jenkins;Splunk;Prometheus
+all tech,23743870,2019,
+all tech,23825234,2020,Excel
+all tech,23886272,2020,Cyber Security;GDPR;AWS;Splunk
+data and AI,24110183,2020,Computer Vision;Embedded;Deep Learning;C;C++
+data and AI,24327863,2020,
+data and AI,26791746,2022,Azure;Power BI;Data Modelling
+data and AI,10e28b0eb55d300d65fd2a435a4f930b38c08867,2022,Machine Learning;scikit-learn;C#;C++;Agile/Scrum
+data and AI,30fa38b6d1905a3ba4d658d20b3c3da03796f7a6,2022,Machine Learning;Python;MLOps
+data and AI,25344432,2021,
+data and AI,25057991,2021,Machine Learning;Google Cloud;BigQuery;dbt;Airflow;PostgreSQL;SQL;Kubernetes;Git;Data Modelling;Python;CI/CD
+data and AI,7dc48a58f41ce8f5be3d02424c79aee5f9ea86a1,2026-Q2,Machine Learning;dbt;SQL;Python;Git;Agile/Scrum;Google Cloud
+data and AI,8366829,2019,Data Modelling;SQL;Machine Learning;Data Warehouse;Azure;Google Cloud;AWS;Python;JavaScript
+data and AI,1a837df13acdc4461f3fb59ab98dbf33c9adcb59,2025,Deep Learning;CI/CD;Machine Learning;Agile/Scrum;LLMs;Generative AI;AWS;Grafana;Databricks;Spark;SQL
+data and AI,145944ee8da37a31d6e0268616357d1bc6149be5,2025,Data Modelling;Data Warehouse;dbt;Snowflake
+data and AI,79f875a737b3a44f2bdf32ab3829657d77b1bf6e,2026-Q1,
+data and AI,a34f981bec0220c5d12c65166d9356434809e4bb,2026-Q1,Azure;Azure Data Factory;Microsoft Fabric
+data and AI,44844acdca3c567e3502690b2b7b81722a1d0ca1,2023,Data Warehouse;ETL/ELT;Cyber Security;Agile/Scrum;Data Modelling

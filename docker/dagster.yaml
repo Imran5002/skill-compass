@@ -1,0 +1,5 @@
+telemetry:
+  enabled: false
+concurrency:
+  pools:
+    default_limit: 2      # reading ads uses a full processor core per file

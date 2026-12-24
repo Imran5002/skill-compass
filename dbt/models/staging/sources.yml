@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: lake
+    description: Parquet written by the extract step, one file per source period
+    tables:
+      - name: ads
+        config: {external_location: "read_parquet('{{ env_var(\"COMPASS_DATA_DIR\", \"../data\") }}/lake/ads/*.parquet', filename = true)"}
+      - name: live
+        config: {external_location: "read_parquet('{{ env_var(\"COMPASS_DATA_DIR\", \"../data\") }}/lake/live.parquet')"}
+      - name: skills
+        config: {external_location: "read_csv('{{ env_var(\"COMPASS_REFERENCE_DIR\", \"../reference\") }}/skills.csv', header = true, all_varchar = true)"}

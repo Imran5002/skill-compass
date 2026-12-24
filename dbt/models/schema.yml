@@ -1,0 +1,25 @@
+version: 2
+models:
+  - name: stg_ads
+    columns:
+      - {name: ad_id, tests: [unique, not_null]}
+      - {name: published, tests: [not_null]}
+  - name: stg_jobs
+    columns:
+      - {name: ad_id, tests: [unique, not_null]}
+      - name: level
+        tests: [{accepted_values: {arguments: {values: [junior, senior, open]}}}]
+      - name: language
+        tests: [not_null, {accepted_values: {arguments: {values: [sv, en]}}}]
+      - name: ai_talk
+        tests: [{accepted_values: {arguments: {values: [work, hiring]}}}]
+  - name: stg_job_skills
+    columns:
+      - {name: ad_id, tests: [{relationships: {arguments: {to: ref('stg_jobs'), field: ad_id}}}]}
+      - {name: category, tests: [not_null]}
+  - name: recent_jobs
+    columns:
+      - {name: ad_id, tests: [unique]}
+  - name: open_jobs
+    columns:
+      - {name: ad_id, tests: [unique]}

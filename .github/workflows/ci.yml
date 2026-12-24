@@ -1,0 +1,38 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dagster,dev]"
+      - run: ruff check .
+      - run: pytest -q
+      - run: dagster definitions validate -m compass.orchestration
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      COMPASS_PERIODS: 2024,2025
+      COMPASS_OFFLINE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose build pipeline
+      - name: Run everything on invented ads
+        run: |
+          docker compose run --rm pipeline compass sample
+          docker compose up -d
+          docker compose ps -a
+      - name: The dashboard has data and Dagster answers
+        run: |
+          curl --fail --silent --retry 20 --retry-delay 3 --retry-all-errors http://localhost:8080/data.js | grep -q "Data Engineer"
+          curl --fail --silent --retry 20

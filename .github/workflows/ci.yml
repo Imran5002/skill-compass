@@ -35,4 +35,6 @@ jobs:
       - name: The dashboard has data and Dagster answers
         run: |
           curl --fail --silent --retry 20 --retry-delay 3 --retry-all-errors http://localhost:8080/data.js | grep -q "Data Engineer"
-          curl --fail --silent --retry 20
+          curl --fail --silent --retry 20 --retry-delay 3 --retry-all-errors http://localhost:3000/server_info
+      - if: always()
+        run: docker compose logs --no-color
